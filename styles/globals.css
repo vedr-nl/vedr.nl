@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans');
+
+@font-face {
+  font-family: "Friends UltraBold";
+  src: url("/fonts/friends/Friends-UltraBold.ttf");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Friends SemiBold';
+  src: url("/fonts/friends/Friends-SemiBold.ttf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Friends Regular';
+  src: url("/fonts/friends/Friends-Regular.ttf");
+  font-display: swap;
+}
+
+/* Typography */
+
+::-moz-selection { /* Code for Firefox */
+  color: #FF6565;
+}
+
+::selection {
+  color: #FF6565;
+  background: #E7E8E9;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* General */
+
+.toolbar {
+  justify-content: space-between;
+  padding: 0px 50px 0px 50px;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+}
+
+.anchor {
+  scroll-margin-top: 180px;
+}
+
+.image-box {
+  height: 100%;
+  position: relative;
+}
+
+.image-box-no-specified-height {
+  position: relative;
+}
+
+.container {
+  padding-inline-start: 1rem;
+  padding-inline-end: 1rem;
+  max-width: 1536px;
+}
+
+/* Hero */
+
+.title-box {
+  margin: auto;
+  margin-top: 20vh;
+  min-height: 50vh;
+  text-align: center;
+}
+
+.title-home-box {
+  margin: auto;
+  margin-top: 20vh;
+  margin-bottom: 10vh;
+  min-height: 50vh;
+  text-align: center;
+}
+
+.active-link {
+  text-decoration: underline;
+  text-decoration-color: #FF6565;
+  text-decoration-thickness: .125em;
+  text-underline-offset: 3.5px;
+}
+
+
+/* Digital Art */
+
+.background-box {
+  width: 100%;
+  padding-bottom: 50px;
+}
+
+.text-parent-box {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+}
+
+.list-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.carousel-background-box {
+  margin-top: 8rem;
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 5rem 3rem 5rem 3rem;
+}
+
+.carousel-background-box-mobile {
+  width: 100%;
+  padding-left: 120px;
+  padding-right: 120px;
+  padding-bottom: 50px;
+}
+
+/* Image carousel */
+.carousel-content-wrapper {
+  overflow: hidden;
+  height: 100%;
+}
+
+.carousel-content {
+  display: flex;
+  transition: all 250ms linear;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.carousel-content::-webkit-scrollbar, .carousel-content::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-content > * {
+  width: 100%;
+  flex-shrink: 0;
+  flex-grow: 1;
+}
+
+.carousel-content.show-1 > * {
+  width: 100%;
+}
+
+.carousel-content.show-2 > * {
+  width: calc(100% / 2);
+}
+
+.carousel-content.show-3 > * {
+  width: calc(100% / 3);
+}
+
+.carousel-content.show-4 > * {
+  width: calc(100% / 4);
+}
+
+.left-arrow, .right-arrow {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  margin-top: -4.5rem;
+  width: 40px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #FF6565;
+  border: none;
+}
+
+.left-arrow:hover, .right-arrow:hover {
+  background: #ff4d4d;
+}
+
+/* Aangenama */
+.flex-parent-aangenaam-box {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  max-width: 80%;
+  gap: 20px;
+}
+
+.employee-background-box {
+  width: 700px;
+  height: 400px;
+  background-repeat: no-repeat;
+  border-radius: 10px;
+  position: relative;
+  justify-content: space-between;
+}
+
+.employee-details-box {
+  position: absolute;
+  bottom: 20px;
+  padding-left: 2rem;
+}
+
+.employee-details-title {
+  font-weight: 600!important;
+  margin-bottom: 10px!important;
+}
+
+/* Image carousel card */
+.card-background {
+  min-height: 400px;
+  background-repeat: no-repeat;
+  margin: 12px;
+  border-radius: 10px;
+}
+
+.card-content-box {
+  margin-left: 2rem;
+  padding-top: 13.5rem;
+}
+
+.card-content-category {
+  color: #ffffff;
+  width: 80%;
+  margin-bottom: 0.5rem;
+}
+
+.card-content-title {
+  color: #ffffff;
+  width: 80%;
+  margin-bottom: 2rem;
+}
+
+/* Important Cards Section */
+
+.simple-card-component {
+  background: #FAFAFA;
+  border-radius: 20px;
+  padding: 50px;
+  margin: 10px;
+}
+
+/* Review component */
+
+.left-arrow-reviews, .right-arrow-reviews {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  vertical-align: center;
+  width: 40px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: none;
+  border: none;
+}
+
+.left-arrow-reviews:hover, .right-arrow-reviews:hover {
+  background: #fafafa;
+}
+
+/* Expertise detail info */
+.parent-box {
+  background: #13293E;
+  width: 100%;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  margin-top: 3rem;
+}
+
+.parent-box-white {
+  background: none;
+  width: 100%;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  margin-top: 3rem;
+}
+
+.child-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+/* Webmaster Package */
+.child-package-box {
+  display: flex;
+  justify-content: space-around;
+  gap: 3rem;
+}
+
+.card-price {
+  font-weight: 600;
+}
+
+
+/* Footer */
+
+.footer-link {
+  text-decoration: none;
+  color: #878787;
+  font-size: 16px;
+}
+
+.footer-link:hover {
+  color: #13293E;
+  cursor: pointer;
+}
