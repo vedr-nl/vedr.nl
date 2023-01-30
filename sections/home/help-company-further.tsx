@@ -11,12 +11,11 @@ const StyledRating = styled(Rating)({
 
 const HelpCompanyFurther = ({content}:any) => {
     return (
-    <Box sx={{display: 'flex', maxWidth: {xs:'70%', xl:'1536px'}, mt:'12rem', flexDirection: {xs:'column-reverse', md:'row'}}}>
+    <Box sx={{display: 'flex', maxWidth: {xs:'70%', xl:'1536px'}, mt:{xs:'4rem', md:'12rem'}, flexDirection: {xs:'column-reverse', md:'row'}}}>
         <Box sx={{
             width:{xs:'100%', md:'50%'}, 
             pr:{xs: '0rem', md: '7rem'},
             textAlign:{xs:'center', md:'start'},
-            mt:{xs:'5rem', md:'0rem'},
             }}>
             <Typography variant="h2">Helpen wij jouw bedrijf ook <span style={{ color: fontColor.accent }}>vedr</span>?</Typography>
             <Typography>Durf jij het avontuur te gaan? Neem dan snel contact met ons op om de mogelijkheden te bespreken.</Typography>

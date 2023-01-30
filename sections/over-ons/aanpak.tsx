@@ -11,8 +11,8 @@ const Aanpak = ({ content }: any) => {
       className="background-box"
       sx={{
         background: colors.primary["500"],
-        pl: { xs: "20px", sm: "120px" },
-        pr: { xs: "20px", sm: "120px" },
+        pl: { xs: "20px", sm: "30px", md: "120px" },
+        pr: { xs: "20px", sm: "30px", md: "120px" },
         pt: "4rem",
         pb: "8rem!important"
       }}
@@ -20,7 +20,6 @@ const Aanpak = ({ content }: any) => {
       <Box
       className="container"
       sx={{
-       
         mb: '8rem',
         display: "flex",
         flexDirection: { xs: "column", lg: "row" },
@@ -28,7 +27,7 @@ const Aanpak = ({ content }: any) => {
         m: "auto"
       }}
       >
-        <Box sx={{ width: { xs: "100%", lg: "60%" }, mt: {xs: "-30%", lg: "-20%", xl: "-15%"} }}>
+        <Box sx={{ width: { xs: "100%", lg: "60%" }, mt: {xs: "-30%", lg: "-15%"}, mb: '3rem' }}>
           <Box width={'100%'} height={{xs:'400px', md: '500px', lg: '600px', xl: '900px'}} className="image-box-no-specified-height">
             <Image
               src={content.image.src}
@@ -37,7 +36,12 @@ const Aanpak = ({ content }: any) => {
             />
           </Box>
         </Box>
-        <Box sx={{ width: { xs: "100%", lg: "40%" }, mt: {xs: "0rem", lg: "2rem"} }} color={{ color: fontColor.secondary }}>
+        <Box 
+        sx={{ 
+          width: { xs: "100%", lg: "40%" }, 
+          mt: {xs: "-6rem", sm: "-2rem", lg: "2rem"}, 
+          mb: {xs: "3rem", lg: "0rem"},
+          }} color={{ color: fontColor.secondary }}>
           <Typography variant="h2" color={{ color: fontColor.secondary }}>
             Onze <span style={{ color: fontColor.accent }}>aanpak</span>
           </Typography>
@@ -55,7 +59,8 @@ const Aanpak = ({ content }: any) => {
       <Grid 
       container 
       className="container"
-      margin="auto">
+      margin="auto"
+      >
         {content.points.map((object: any, index: number) => {
           return <TitleWithText content={object} key={index} />;
         })}

@@ -10,7 +10,7 @@ export default function VisieMissie({content}:any) {
         flexDirection: { xs: "column", md: "row" }, 
         maxWidth: '80%',
         textAlign: 'center',
-        mb: '16rem',
+        mb: {xs: '4rem', md:'16rem'},
         gap: "3rem" 
       }}
     >

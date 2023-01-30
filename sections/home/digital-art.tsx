@@ -24,7 +24,8 @@ const DigitalArt = ({content, cases}:any) => {
             className="image-box-no-specified-height"
             sx={{ 
                 margin: 'auto', 
-                mt: '-5em', width: '1420px', 
+                mt: '-7rem', 
+                width: '1420px', 
                 height: {xs:'400px', md: '500px', lg: '900px'} 
             }}>
                 <Image src={content.image.src} alt={content.image.alt} fill />
@@ -35,7 +36,7 @@ const DigitalArt = ({content, cases}:any) => {
         <Box className="text-parent-box container" sx={{
             pl: { xs: '10px', md: '20px!important', lg: '120px!important' },
             pr: { xs: '10px', md: '20px!important', lg: '120px!important' },
-            mt: { xs: '2rem', md: '8rem', lg: '8rem' },
+            mt: { xs: '0rem', md: '5rem' },
             margin: 'auto',
             flexDirection: { xs: 'column', md: 'row' },
             color: fontColor.secondary,

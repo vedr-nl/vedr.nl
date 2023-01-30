@@ -7,8 +7,8 @@ import fontColor from "../../styles/theme/fontColor";
 const ExtraInformation = ({content}:any) => {
     return (
     <Box className="parent-box-white" sx={{
-        pl: { xs: '20px', sm: '120px' },
-        pr: { xs: '20px', sm: '120px' },
+        pl: { xs: '20px', md: '120px' },
+        pr: { xs: '20px', md: '120px' },
         textAlign: 'center'
     }}>
         <Box
@@ -18,9 +18,9 @@ const ExtraInformation = ({content}:any) => {
                 flexDirection: { xs: 'column', md: 'row' }
             }}>
 
-            <Box width={'80%'} margin={'auto'}>
+            <Box width={{xs:'100%', md:'80%'}} margin={'auto'}>
                 <Typography variant="h2">{content.title}</Typography>
-                <Box maxWidth={'80%'} m={'auto'}>
+                <Box maxWidth={{xs:'100%', md:'80%'}} m={'auto'}>
                     <Typography variant="caption">{content.intro}</Typography>
                     <Typography  mt={'1rem'}>{content.description}</Typography>
                 </Box>

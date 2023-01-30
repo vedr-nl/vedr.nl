@@ -8,7 +8,11 @@ import * as Unicons from '@iconscout/react-unicons';
 export default function ExtensiveCard({item}:any) {
 
     return (
-    <Box className="anchor" flex={'45%'} p={'50px 50px 0px 50px'} id={item.id}>
+    <Box 
+    className="anchor" 
+    flex={'45%'} 
+    p={{xs: '0', md:'50px 50px 0px 50px'}} 
+    id={item.id}>
         <Box className="image-box-no-specified-height" width={'100px'} height={'150px'}>
             <Image src={item.image.src} alt={item.image.alt} fill />
         </Box>

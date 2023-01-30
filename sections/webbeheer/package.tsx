@@ -7,8 +7,8 @@ import fontColor from "../../styles/theme/fontColor";
 const Package = ({content}:any) => {
     return (
     <Box className="parent-box-white container" sx={{
-        pl: { xs: '20px', sm: '120px' },
-        pr: { xs: '20px', sm: '120px' },
+        pl: { xs: '20px', md: '120px' },
+        pr: { xs: '20px', md: '120px' },
         mt: '0px!important'
     }}>
         <Box
@@ -44,7 +44,7 @@ const Package = ({content}:any) => {
                         <Typography sx={{ mt: -2.5, mb: 3 }} color={fontColors.grey}>Wij nemen de last van je schouders!</Typography>
                         <Typography className="card-price">€24,99 / per maand</Typography>
                     </CardContent>
-                    <CardActions>
+                    <CardActions sx={{justifyContent: "center"}}>
                         <Link href={'/contact'}>
                             <Button variant="dark" sx={{margin: 'auto', mb: '2rem'}}>Dit wil ik!</Button>
                         </Link>
