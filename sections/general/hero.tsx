@@ -9,7 +9,6 @@ const Hero = ({content}:any) => {
             fontSize:{xs: '24px', lg:'32px'}, 
             maxWidth:{xs: '70%', md: '80%', lg:'850px'}, 
             lineHeight: 1.3,
-            margin:'auto' 
             }}>
                 {content.description}
         </Typography>

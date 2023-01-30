@@ -6,7 +6,7 @@ import fontColor from "../../styles/theme/fontColor";
 
 const Package = ({content}:any) => {
     return (
-    <Box className="parent-box-white" sx={{
+    <Box className="parent-box-white container" sx={{
         pl: { xs: '20px', sm: '120px' },
         pr: { xs: '20px', sm: '120px' },
         mt: '0px!important'

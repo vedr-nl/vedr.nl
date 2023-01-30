@@ -25,10 +25,9 @@ const Information = ({content}:any) => {
         pr: { xs: '20px', sm: '120px' },
     }}>
         <Box
-            className="child-box"
+            className="child-box container"
             sx={{
-                ml: { xs: '10px', md: '20px!important', lg: '120px!important' },
-                mr: { xs: '0px', md: '20px!important', lg: '120px!important' },
+                m: 'auto',
                 flexDirection: { xs: 'column', md: 'row' }
             }}>
 
