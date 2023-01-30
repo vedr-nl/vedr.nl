@@ -14,10 +14,8 @@ import Toolbar from '@mui/material/Toolbar';
 import Button from '@mui/material/Button';
 import colors from '../styles/theme/colors';
 import fontColor from '../styles/theme/fontColor';
-import * as Unicons from '@iconscout/react-unicons';
 import { useRouter } from 'next/router';
 import { useState } from 'react';
-// import { UisHome } from '@iconscout/react-unicons-solid'
 
 const drawerWidth = 240;
 const navItems = [{label:'over ons', link:'/over-ons'}, {label:'diensten', link:'/diensten'}, {label:'werk', link:'/werk'}, {label:'contact', link:'/contact'}];
