@@ -294,6 +294,10 @@ a {
   font-weight: 600;
 }
 
+/* Hosting */
+.cta-hosting {
+  background: #000 url('/cta-background.jpeg') no-repeat
+}
 
 /* Footer */
 

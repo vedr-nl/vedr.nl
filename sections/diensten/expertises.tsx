@@ -8,6 +8,7 @@ const Expertises = ({content}:any) => {
         background: colors.primary['500'],
         pl: {xs: '20px', sm: '120px'},
         pr: {xs: '20px', sm: '120px'},
+        pb: '8rem!important'
         }}>
         
         <Box className="flex container" gap={12} flexWrap={'wrap'} m={"auto"}>

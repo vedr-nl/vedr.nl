@@ -14,7 +14,8 @@ export default function ExtensiveCard({item}:any) {
         </Box>
         <Typography variant="h3" color={fontColors.secondary} mt={'1rem'}>{item.title}</Typography>
         <Typography color={fontColors.secondary}>{item.description}</Typography>
-        <Box sx={{ ml: '-1.5rem', mt: { xs: '2rem', md: '1rem' } }}>
+        {item.pageItems.length > 0 &&
+        (<Box sx={{ ml: '-1.5rem', mt: { xs: '2rem', md: '1rem' } }}>
             <List>
                 {item.pageItems.map((page: any) => (
                     <Link key={page.label} href={page.url} passHref>
@@ -26,7 +27,8 @@ export default function ExtensiveCard({item}:any) {
                     </Link>
                 ))}
             </List>
-        </Box>
+        </Box>)
+        }
     </Box>
 
 )}

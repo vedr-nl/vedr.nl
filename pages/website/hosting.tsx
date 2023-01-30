@@ -9,7 +9,10 @@ import Hero from '../../sections/general/hero';
 import Information from '../../sections/general/information';
 import PriceCard from '../../components/priceCard';
 import * as Unicons from '@iconscout/react-unicons';
-import { Box } from '@mui/material';
+import { Box, Typography } from '@mui/material';
+import { Expertises } from '../../sections/diensten';
+import { HelpCompanyFurther } from '../../sections/home';
+import fontColors from '../../styles/theme/fontColor';
 
 export async function getStaticProps() {
   const reviews = await client.getEntries({
@@ -23,7 +26,7 @@ export async function getStaticProps() {
   };
 }
 
-const Hosting: NextPage = () => {  
+const Hosting: NextPage = ({reviews}:any) => {  
   const iconSize = '30px';
   const iconColor = '#FF6565';
 
@@ -214,6 +217,68 @@ const Hosting: NextPage = () => {
       },
     ]
   }
+
+  const expertisesContent = {
+    expertises: [
+      {
+        id: "opslag",
+        image: {src: "/icons/cloud-check-thin.svg", alt:"Opslag"},
+        title: "Opslag",
+        description: "Alle inhoud op je website moet worden opgeslagen, dit gebeurd op onze server. Het is belangrijk dat je voldoende ruimte hebt om al je inhoud (afbeeldingen, video’s en pagina’s) op te kunnen slaan. Wij gebruiken een SSD (Solid State Drive), deze is tot 5x sneller dan een gewone harde schijf. Dit zorgt voor hele snelle laadtijden.",
+        pageItems: [
+        ],
+      },
+      {
+        id: "domein",
+        image: {src: "/icons/globe-thin.svg", alt:"Domein en SSL"},
+        title: "Domeinen en SSL",
+        description: "Met een domeinnaam kun je gevonden worden op het internet. Dit is de eerste stap om je website online te zetten. SSL is een certificaat dat zorgt voor een beveiligde verbinding tussen jouw website en het internet en het beveiligd de gegevens.",
+        pageItems: [],
+      },
+      {
+        id: "email",
+        image: {src: "/icons/envelope-thin.svg", alt:"Email"},
+        title: "E-mail",
+        description: "We zorgen voor een zakelijke e-mailadres dat eindigd met jouw gekozen domeinnaam. Je kan deze bekijken vanuit jouw eigen mail programma. Wij gebruiken een SSD (Solid State Drive), deze is tot 5x sneller dan een gewone harde schijf. Dit zorgt voor hele snelle laadtijden.",
+        pageItems: [],
+      },
+      {
+        id: "ddos",
+        image: {src: "/icons/lock-access-thin.svg", alt:"Ddos protectie"},
+        title: "DDoS protectie",
+        description: "Met een (Distributed) Denial-of-Service-aanval (DDoS–aanval) wordt de capaciteit van de server aangevallen. Het resultaat van deze aanval is dat de websites die op de server staan slecht of helemaal niet meer bereikbaar zijn. De servers die wij gebruiken zijn hier optimaal voor beschermd.",
+        pageItems: [],
+      },
+      {
+        id: "database",
+        image: {src: "/icons/database-thin.svg", alt:"Database"},
+        title: "Database",
+        description: "In een database worden al je gegevens van je website opgeslagen. Dit zijn bijvoorbeeld de artikelen van je webshop zijn of de account gegevens van je WordPress website.",
+        pageItems: [],
+      },
+      {
+        id: "backup",
+        image: {src: "/icons/backup-thin.svg", alt:"Backup"},
+        title: "Back-up",
+        description: "Dit is een reservekopie van je website en database. In zo een kopie worden alle gegevens opgeslagen.",
+        pageItems: [],
+      },
+      {
+        id: "verhuisservice",
+        image: {src: "/icons/truck-thin.svg", alt:"Verhuisservice"},
+        title: "Verhuisservice",
+        description: "Als je al een website hebt en je deze bij ons wilt laten hosten, regelen wij gratis het overzetten.",
+        pageItems: [],
+      },
+      {
+        id: "support",
+        image: {src: "/icons/comment-question-thin.svg", alt:"Support"},
+        title: "Support",
+        description: "Via onze admin controle pagina houden wij je website in de gaten of deze goed blijft draait. We staan altijd voor je klaar, voor al je vragen en helpen je hierbij graag.",
+        pageItems: [],
+      },
+    ]
+  };
   
   return (
     <div className={styles.container}>
@@ -242,7 +307,6 @@ const Hosting: NextPage = () => {
         <Hero content={heroContent}></Hero>
         <Information content={informationContent} />
 
-
         <Box
         sx={{
           marginTop: '8rem',
@@ -255,6 +319,17 @@ const Hosting: NextPage = () => {
             <PriceCard content={card} key={card.title} />
             ))}
         </Box>
+
+        <Box className="background-box cta-hosting" mt={'8rem'} textAlign={'center'}>
+          <Box pt={'4rem'} color={fontColors.secondary}>
+            <Typography variant='h4' lineHeight={'0px!important'} fontWeight={600}>Lees hieronder meer over de inhoud van de hostingpakketten</Typography>
+            <Typography>Voor meer vragen kun je altijd bij ons terecht!</Typography>
+          </Box>
+
+        </Box>
+
+        <Expertises content={expertisesContent} />
+        <HelpCompanyFurther content={reviews} />
 
       </main>
 
