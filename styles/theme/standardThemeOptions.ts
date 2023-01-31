@@ -221,6 +221,32 @@ const standardThemeOptions:ThemeOptions = {
           }
         },
       ],
+    },
+    MuiInputLabel: {
+      styleOverrides: {
+          root: {
+            color: colors.primary['500'],
+          },
+      },
+    },
+    MuiTextField: {
+      styleOverrides: {
+        root: {
+          '& .MuiOutlinedInput-root': {
+            '& fieldset': {
+              borderColor: colors.primary['500'],
+              borderWidth: '1px',
+            },
+            '&:hover fieldset': {
+              borderColor: colors.primary['800'],
+              borderWidth: '0.15rem',
+            },
+            '&.Mui-focused fieldset': {
+              borderColor: colors.primary['800'],
+            },
+          },
+        },
+    },
     }
   },
 };
