@@ -4,6 +4,7 @@ import ResponsiveAppBar from '../components/responsiveAppBar'
 import styles from '../styles/Home.module.css'
 import Hero from '../sections/contact/hero'
 import Footer from '../components/footer'
+import ContactForm from '../components/contactForm'
 
 const Contact: NextPage = () => {
 
@@ -35,6 +36,7 @@ const Contact: NextPage = () => {
         
         <Hero/>
 
+        <ContactForm/>
         </main>
 
         <footer>

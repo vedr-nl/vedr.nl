@@ -27,8 +27,8 @@ export default function Footer() {
                 </Box>
 
                 <Box ml={{xs:'0rem', md:'5rem'}}>
-                    <Link href="/"><Typography className="footer-link">Privacy beleid</Typography></Link>
-                    <Link href="/"><Typography className="footer-link">Algemene voorwaarden</Typography></Link>
+                    <Link href="/privacy-beleid"><Typography className="footer-link">Privacy beleid</Typography></Link>
+                    <Link href="/algemene-voorwaarden"><Typography className="footer-link">Algemene voorwaarden</Typography></Link>
                 </Box>
             </Box>
         </Box>

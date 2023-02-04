@@ -7,6 +7,7 @@ import ResponsiveAppBar from '../components/responsiveAppBar'
 import { Hero, DigitalArt, HelpCompanyFurther, ImportantCards } from '../sections/home'
 import Footer from '../components/footer'
 
+
 export async function getStaticProps() {
   const reviews = await client.getEntries({
     content_type: "reviews",
@@ -25,6 +26,7 @@ export async function getStaticProps() {
 }
 
 const Home: NextPage = ({reviews, cases}:any) => {  
+  console.log(reviews)
 
   const heroContent = {
     title: "Internetbureau in Zeeland om jou verder te helpen",
@@ -58,7 +60,6 @@ const Home: NextPage = ({reviews, cases}:any) => {
           order: 3
       },
   ]}
-
 
   return (
     <div className={styles.container}>

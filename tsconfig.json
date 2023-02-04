@@ -15,6 +15,6 @@
     "jsx": "preserve",
     "incremental": true
   },
-  "include": ["**/*.ts", "**/*.tsx", "custom-d.ts"],
+  "include": ["**/*.ts", "**/*.tsx", "custom-d.ts", "pages/api/contact.js"],
   "exclude": ["node_modules", "next-env.d.ts"]
 }
