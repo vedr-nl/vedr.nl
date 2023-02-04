@@ -2,6 +2,7 @@ import type { NextPage } from 'next'
 import Head from 'next/head'
 import { client } from "../utility/useContentful";
 import styles from '../styles/Home.module.css'
+import React from 'react';
 
 import ResponsiveAppBar from '../components/responsiveAppBar'
 import { Hero, DigitalArt, HelpCompanyFurther, ImportantCards } from '../sections/home'
@@ -26,7 +27,6 @@ export async function getStaticProps() {
 }
 
 const Home: NextPage = ({reviews, cases}:any) => {  
-  console.log(reviews)
 
   const heroContent = {
     title: "Internetbureau in Zeeland om jou verder te helpen",

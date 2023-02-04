@@ -5,6 +5,7 @@ import fontColor from "../../styles/theme/fontColor";
 import * as Unicons from '@iconscout/react-unicons';
 import Link from "next/link";
 import Carousel from "./carousel";
+import React from "react";
 
 const DigitalArt = ({content, cases}:any) => {
     const theme = useTheme();

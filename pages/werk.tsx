@@ -2,18 +2,40 @@ import type { NextPage } from 'next'
 import Head from 'next/head'
 import ResponsiveAppBar from '../components/responsiveAppBar'
 import styles from '../styles/Home.module.css'
-import Hero from '../sections/werk/hero'
-import Cases from '../sections/werk/cases'
 import Footer from '../components/footer'
+import Cases from '../sections/werk/cases'
+import { Hero } from '../sections/diensten'
+import React from 'react'
+import { client } from '../utility/useContentful'
+import { HelpCompanyFurther } from '../sections/home'
 
-const Werk: NextPage = () => {
+export async function getStaticProps() {
+  const cases = await client.getEntries({
+    content_type: "cases",
+  });
+  const reviews = await client.getEntries({
+    content_type: "reviews",
+  });
 
-    const casesContent = {
-        image: { src: "/cases.svg", alt: "Cases bij Vedr" },
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
-        bekijken: [{label:'Websites', link:'/diensten#websites'}]
+  return {
+    props: {
+      cases: cases.items,
+      reviews: reviews.items,
+    },
+  };
+}
 
-      }
+const Werk: NextPage = ({cases, reviews}:any) => {
+
+  const heroContent = {
+    title: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+  };
+
+  const casesContent = {
+      image: { src: "/cases.svg", alt: "Cases bij Vedr" },
+      description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+      bekijken: [{label:'Websites', link:'/diensten#websites'}],
+  }
     
  
     return (
@@ -41,8 +63,9 @@ const Werk: NextPage = () => {
   
         <main className={styles.main}>
         
-        <Hero />
-        <Cases content={casesContent} />
+        <Hero content={heroContent}/>
+        <Cases content={casesContent} cases={cases} />
+        <HelpCompanyFurther content={reviews}/>
   
   
         </main>

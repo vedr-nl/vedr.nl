@@ -7,6 +7,7 @@ import ResponsiveAppBar from '../components/responsiveAppBar'
 import { Expertises, Hero } from '../sections/diensten'
 import Footer from '../components/footer'
 import { HelpCompanyFurther } from '../sections/home';
+import React from 'react';
 
 export async function getStaticProps() {
   const reviews = await client.getEntries({

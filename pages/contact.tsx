@@ -5,6 +5,7 @@ import styles from '../styles/Home.module.css'
 import Hero from '../sections/contact/hero'
 import Footer from '../components/footer'
 import ContactForm from '../components/contactForm'
+import React from 'react';
 
 const Contact: NextPage = () => {
 

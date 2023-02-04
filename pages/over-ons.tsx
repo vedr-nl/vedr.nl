@@ -1,5 +1,7 @@
 import type { NextPage } from 'next'
 import Head from 'next/head'
+import React from 'react';
+
 import ResponsiveAppBar from '../components/responsiveAppBar'
 import styles from '../styles/Home.module.css'
 import { Aangenaam, Aanpak, VisieMissie } from '../sections/over-ons'

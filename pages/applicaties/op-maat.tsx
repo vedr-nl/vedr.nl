@@ -9,6 +9,7 @@ import Hero from '../../sections/general/hero'
 import Information from '../../sections/general/information'
 import HelpCompanyFurther from '../../sections/home/help-company-further';
 import ExtraInformation from '../../sections/general/extraInformation';
+import React from 'react';
 
 export async function getStaticProps() {
   const reviews = await client.getEntries({

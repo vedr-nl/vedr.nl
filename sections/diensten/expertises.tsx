@@ -1,6 +1,7 @@
 import { Box } from "@mui/material";
 import colors from "../../styles/theme/colors";
 import ExtensiveCard from "../../components/extensiveCard";
+import React from "react";
 
 const Expertises = ({content}:any) => {
     return (

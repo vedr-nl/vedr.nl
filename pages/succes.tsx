@@ -3,6 +3,7 @@ import Head from 'next/head'
 import ResponsiveAppBar from '../components/responsiveAppBar'
 import styles from '../styles/Home.module.css'
 import Footer from '../components/footer'
+import React from 'react';
 
 const Succes: NextPage = () => {
 

@@ -76,7 +76,7 @@ export default function ResponsiveAppBar() {
             ))}
           </Box>
           <Box sx={{ display: { xs: 'none', md: 'block' } }}>
-            <Button variant='dark'>Offerte aanvragen</Button>
+            <Link href={'/contact'}><Button variant='dark'>Offerte aanvragen</Button></Link>
           </Box>
 
           <IconButton

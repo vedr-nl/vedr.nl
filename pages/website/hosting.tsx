@@ -2,6 +2,7 @@ import type { NextPage } from 'next'
 import Head from 'next/head'
 import styles from '../../styles/Home.module.css'
 import { client } from "../../utility/useContentful";
+import React from 'react';
 
 import ResponsiveAppBar from '../../components/responsiveAppBar'
 import Footer from '../../components/footer'
