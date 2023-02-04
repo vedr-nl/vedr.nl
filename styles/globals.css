@@ -299,6 +299,45 @@ a {
   background: #000 url('/cta-background.jpeg') no-repeat
 }
 
+/* Cases */
+.case-category-box {
+  border-radius: 50px;
+  padding: 12px 25px 12px 25px;
+  margin-top: 2rem;
+}
+
+.case-image {
+  width: 1280px;
+}
+
+/* MD */
+@media only screen and (max-width: 1536px) {
+  .case-image {
+    width: 1080px;
+  }
+}
+
+/* MD */
+@media only screen and (max-width: 1200px) {
+  .case-image {
+    width: 720px;
+  }
+}
+
+/* SM */
+@media only screen and (max-width: 800px) {
+  .case-image {
+    width: 480px;
+  }
+}
+
+/* XS */
+@media only screen and (max-width: 600px) {
+  .case-image {
+    width: 350px;
+  }
+}
+
 /* Footer */
 
 .footer-link {

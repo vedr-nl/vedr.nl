@@ -5,6 +5,13 @@ import ResponsiveAppBar from "../../components/responsiveAppBar"
 import styles from '../../styles/Home.module.css'
 import { client } from "../../utility/useContentful"
 import { documentToReactComponents } from '@contentful/rich-text-react-renderer'
+import Hero from "../../sections/general/hero"
+import { Cases } from "@mui/icons-material"
+import IconNextToText from "../../components/icon-next-to-text"
+import { Box, Divider, Typography } from "@mui/material"
+import colors from "../../styles/theme/colors"
+import fontColors from "../../styles/theme/fontColor"
+import Image from 'next/image'
 
 export async function getStaticPaths() {
     const cases = await client.getEntries({
@@ -12,7 +19,6 @@ export async function getStaticPaths() {
       });
 
     const paths = cases.items.map((item:any) => {
-      console.log(item)
       return {
         params: {
           slug: item.fields.slug 
@@ -42,6 +48,16 @@ const Werk: NextPage = ({cases}:any) => {
 
     const { title, category, customerName, caseDescription, image, introShort, slug, websiteUrl } = cases.fields
 
+    const heroContent = {
+      title: title,
+      description: introShort,
+    }
+
+    const infoContent = {
+      name: customerName,
+      websiteUrl: websiteUrl,
+    }
+
     console.log(cases)
     let url = "https://vedr.nl/werk/" + slug
     let ogTitle = title + " | Vedr - Internetbureau in Zeeland"
@@ -69,6 +85,31 @@ const Werk: NextPage = ({cases}:any) => {
       <ResponsiveAppBar/>
   
         <main className={styles.main}>
+          <Hero content={heroContent} />
+          <IconNextToText content={infoContent} />
+          <Box className="case-category-box" bgcolor={colors.primary['500']} color={fontColors.secondary}>
+            <Typography>{category}</Typography>
+          </Box>
+
+          <Box 
+          className="background-box" 
+          sx={{ 
+              background: colors.primary['500'],
+              pl: {xs: '20px', sm: '120px'},
+              pr: {xs: '20px', sm: '120px'},
+              mt: '12rem',
+              }}>
+          <Box sx={{ display: 'flex' }}>
+              <Box 
+              className="image-box-no-specified-height"
+              sx={{ 
+                  margin: 'auto', 
+                  mt: '-5rem', 
+              }}>
+                  <img src={image.fields.file.url} alt={image.fields.title} className="case-image" />
+              </Box>
+            </Box>
+          </Box>
 
           {documentToReactComponents(caseDescription)}
         
