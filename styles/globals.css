@@ -35,6 +35,14 @@ a {
   text-decoration: none;
 }
 
+h2 {
+  font-family: 'Friends UltraBold';
+  font-size: 48px;
+  line-height: 1.1;
+  margin-bottom: 1.8rem;
+  margin-top: 4rem;
+}
+
 /* General */
 
 .toolbar {
@@ -294,6 +302,7 @@ a {
   font-weight: 600;
 }
 
+
 /* Hosting */
 .cta-hosting {
   background: #000 url('/cta-background.jpeg') no-repeat
@@ -309,6 +318,7 @@ a {
 .case-image {
   width: 1280px;
 }
+
 
 /* MD */
 @media only screen and (max-width: 1536px) {
@@ -335,6 +345,10 @@ a {
 @media only screen and (max-width: 600px) {
   .case-image {
     width: 350px;
+  }
+
+  h2 {
+    font-size: 30px;
   }
 }
 

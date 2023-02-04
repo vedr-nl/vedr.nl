@@ -1,17 +1,19 @@
 import { NextPage } from "next"
 import Head from "next/head"
-import Footer from "../../components/footer"
-import ResponsiveAppBar from "../../components/responsiveAppBar"
-import styles from '../../styles/Home.module.css'
-import { client } from "../../utility/useContentful"
-import { documentToReactComponents } from '@contentful/rich-text-react-renderer'
-import Hero from "../../sections/general/hero"
-import { Cases } from "@mui/icons-material"
-import IconNextToText from "../../components/icon-next-to-text"
-import { Box, Divider, Typography } from "@mui/material"
+
 import colors from "../../styles/theme/colors"
 import fontColors from "../../styles/theme/fontColor"
-import Image from 'next/image'
+import styles from '../../styles/Home.module.css'
+import { Box, Typography } from "@mui/material"
+
+import { client } from "../../utility/useContentful"
+import { documentToReactComponents } from '@contentful/rich-text-react-renderer'
+
+import ResponsiveAppBar from "../../components/responsiveAppBar"
+import Hero from "../../sections/general/hero"
+import IconNextToText from "../../components/icon-next-to-text"
+import { HelpCompanyFurther } from "../../sections/home"
+import Footer from "../../components/footer"
 
 export async function getStaticPaths() {
     const cases = await client.getEntries({
@@ -37,14 +39,20 @@ export async function getStaticProps({ params }:any) {
         content_type: "cases",
         'fields.slug': params.slug
       });
+    const reviews = await client.getEntries({
+      content_type: "reviews",
+    });
 
       return {
-        props: { cases: items[0] }
+        props: { 
+          cases: items[0],
+          reviews: reviews.items,
+        }
       }
 }
 
 
-const Werk: NextPage = ({cases}:any) => {  
+const Werk: NextPage = ({cases, reviews}:any) => {  
 
     const { title, category, customerName, caseDescription, image, introShort, slug, websiteUrl } = cases.fields
 
@@ -58,7 +66,6 @@ const Werk: NextPage = ({cases}:any) => {
       websiteUrl: websiteUrl,
     }
 
-    console.log(cases)
     let url = "https://vedr.nl/werk/" + slug
     let ogTitle = title + " | Vedr - Internetbureau in Zeeland"
     return (
@@ -111,8 +118,18 @@ const Werk: NextPage = ({cases}:any) => {
             </Box>
           </Box>
 
-          {documentToReactComponents(caseDescription)}
-        
+          <Box className="container" sx={{
+            mt: '2rem',
+            pl: {xs: '20px', sm: '120px'},
+            pr: {xs: '20px', sm: '120px'},
+            width: {xs: '100%', md: '80%', lg:'60%'},
+            textAlign: 'center'
+          }}>
+            {documentToReactComponents(caseDescription)}
+          </Box>
+
+          <HelpCompanyFurther content={reviews} />
+
         </main>
 
         <footer>

@@ -1,6 +1,7 @@
 import { Box, Grid, Typography } from '@mui/material'
 import React from 'react'
 import * as Unicons from '@iconscout/react-unicons';
+import Link from 'next/link';
 
 
 const IconNextToText = ({content}:any) => {
@@ -28,7 +29,7 @@ const IconNextToText = ({content}:any) => {
             flexWrap: 'wrap',
         }}>
             <Unicons.UilGlobe width={'50px'} height={'50px'} />
-            <Typography ml={'1rem'}>{content.websiteUrl}</Typography>
+            <Link href={'https://' + content.websiteUrl}><Typography ml={'1rem'}>{content.websiteUrl}</Typography></Link>
         </Box>
         
     </Box>

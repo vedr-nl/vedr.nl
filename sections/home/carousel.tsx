@@ -1,4 +1,5 @@
 import { Box, Button, Typography, useMediaQuery, useTheme } from "@mui/material";
+import Link from "next/link";
 import CarouselComponent from "../../components/carousel";
 
 
@@ -20,7 +21,7 @@ export default function Carousel({cases}:any) {
                         <Box className='card-content-box'>
                             <Typography className='card-content-category'>{object.fields.category}</Typography>
                             <Typography className='card-content-title' variant='h3'>{object.fields.title}</Typography>
-                            <Button variant='light'>Bekijken</Button>
+                            <Link href={object.fields.slug}><Button variant='light'>Bekijken</Button></Link>
                         </Box>
                     </Box>
                 </Box>

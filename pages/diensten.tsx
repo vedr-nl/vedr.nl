@@ -15,7 +15,7 @@ export async function getStaticProps() {
 
   return {
     props: {
-      reviews: reviews.items[0],
+      reviews: reviews.items,
     },
   };
 }
