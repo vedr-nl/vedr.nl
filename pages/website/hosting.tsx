@@ -311,6 +311,7 @@ const Hosting: NextPage = ({reviews}:any) => {
         <Box
         sx={{
           marginTop: '8rem',
+          mb: '8rem',
           display: 'flex',
           flexDirection: {xs: 'column', md: 'row'},
           pl: {xs: '20px', lg: '120px'},
@@ -319,14 +320,6 @@ const Hosting: NextPage = ({reviews}:any) => {
         {priceCardContent.cards.map((card:any) => (
             <PriceCard content={card} key={card.title} />
             ))}
-        </Box>
-
-        <Box className="background-box cta-hosting" mt={'8rem'} textAlign={'center'}>
-          <Box pt={'4rem'} color={fontColors.secondary}>
-            <Typography variant='h4' lineHeight={'0px!important'} fontWeight={600}>Lees hieronder meer over de inhoud van de hostingpakketten</Typography>
-            <Typography>Voor meer vragen kun je altijd bij ons terecht!</Typography>
-          </Box>
-
         </Box>
 
         <Expertises content={expertisesContent} />
