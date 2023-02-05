@@ -9,6 +9,7 @@ import { Box, Typography } from "@mui/material"
 
 import { client } from "../../utility/useContentful"
 import { documentToReactComponents } from '@contentful/rich-text-react-renderer'
+import * as Unicons from '@iconscout/react-unicons';
 
 import ResponsiveAppBar from "../../components/responsiveAppBar"
 import Hero from "../../sections/general/hero"
@@ -63,8 +64,12 @@ const Werk: NextPage = ({cases, reviews}:any) => {
     }
 
     const infoContent = {
-      name: customerName,
-      websiteUrl: websiteUrl,
+      leftIcon: <Unicons.UilUserCircle width={'50px'} height={'50px'} />,
+      leftText: customerName,
+      leftUrlKind: 'null',
+      rigthIcon: <Unicons.UilGlobe width={'50px'} height={'50px'} />,
+      rightText: websiteUrl,
+      rightUrlKind: 'https://'
     }
 
     let url = "https://vedr.nl/werk/" + slug

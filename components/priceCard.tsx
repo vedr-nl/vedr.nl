@@ -9,7 +9,7 @@ export default function PriceCard({content}:any) {
       };
 
     return (
-    <Box className="simple-card-component" sx={{textAlign: 'center', width: {xs: '100%', md:'33.3%'} }}>
+    <Box className="simple-card-component" sx={{textAlign: 'center', width: {xs: '100%', md:'33.3%'}, m:{xs:'0px', md:'10px'}, mb:{xs:'20px', md:'0px'} }}>
         <Typography variant='h3' sx={{ mb: '1rem' }}>{content.title}</Typography>
         <Typography margin='auto' sx={{width:{xs:'100%', md:'85%'}}}  fontSize={'90%'}>{content.description}</Typography>
         <Typography fontWeight={600} fontSize={'120%'} mt={'1.5rem'}>€ {content.price} / per maand</Typography>

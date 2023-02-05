@@ -39,7 +39,7 @@ export default function ContactForm() {
     }
 
     return (
-        <Box width={{xs: '90%', sm: '500px', md: '800px'}}>
+        <Box width={{xs: '90%', sm: '500px', md: '800px'}} mt={'6rem'}>
 
             <Box component="form" onSubmit={(e)=>{handleSubmit(e)}} >
                 <legend><Typography variant="h3" textAlign={'center'}>Neem contact met ons op</Typography></legend>

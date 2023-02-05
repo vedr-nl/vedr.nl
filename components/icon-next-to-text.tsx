@@ -1,6 +1,5 @@
 import { Box, Grid, Typography } from '@mui/material'
 import React from 'react'
-import * as Unicons from '@iconscout/react-unicons';
 import Link from 'next/link';
 
 
@@ -12,6 +11,7 @@ const IconNextToText = ({content}:any) => {
       gap: {xs: 0, md:'4rem'},
       mt: {xs:'3rem', md: 0},
       flexDirection: { xs: "column", md: "row" },
+      justifyContent: 'center',
     }}
     >
         <Box style={{
@@ -19,8 +19,11 @@ const IconNextToText = ({content}:any) => {
             alignItems: 'center',
             flexWrap: 'wrap',
         }}>
-            <Unicons.UilUserCircle width={'50px'} height={'50px'} />
-            <Typography ml={'1rem'}>{content.name}</Typography>
+            {content.leftIcon}
+            {content.leftUrlKind == 'null' ? 
+            <Typography ml={'1rem'}>{content.leftText}</Typography>:
+            <Link href={content.leftUrlKind + content.leftText}><Typography ml={'1rem'}>{content.leftText}</Typography></Link>
+          }
         </Box>
 
         <Box style={{
@@ -28,8 +31,8 @@ const IconNextToText = ({content}:any) => {
             alignItems: 'center',
             flexWrap: 'wrap',
         }}>
-            <Unicons.UilGlobe width={'50px'} height={'50px'} />
-            <Link href={'https://' + content.websiteUrl}><Typography ml={'1rem'}>{content.websiteUrl}</Typography></Link>
+            {content.rigthIcon}
+            <Link href={content.rightUrlKind + content.rightText}><Typography ml={'1rem'}>{content.rightText}</Typography></Link>
         </Box>
         
     </Box>

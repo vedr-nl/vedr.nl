@@ -4,6 +4,8 @@ import ResponsiveAppBar from '../components/responsiveAppBar'
 import styles from '../styles/Home.module.css'
 import Footer from '../components/footer'
 import React from 'react';
+import { Button, Typography } from '@mui/material'
+import * as Unicons from '@iconscout/react-unicons';
 
 const Succes: NextPage = () => {
 
@@ -33,10 +35,11 @@ const Succes: NextPage = () => {
   
         <main className={styles.main}>
         
-        Succes pagina
+        <Unicons.UilCheckCircle width="125px" height="125px" style={{ color: "#FF6565" }} />
+        <Typography variant='h1'>Succes!</Typography>
         <br/>
-        Keer terug naar home
-  
+        <Button variant='dark'>Keer terug naar home</Button>
+
         </main>
 
         <footer>

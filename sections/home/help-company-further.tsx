@@ -1,4 +1,5 @@
 import { Box, Button, Divider, Rating, styled, Typography } from "@mui/material";
+import Link from "next/link";
 import ReviewComponent from "../../components/reviews";
 import colors from "../../styles/theme/colors";
 import fontColor from "../../styles/theme/fontColor";
@@ -19,7 +20,7 @@ const HelpCompanyFurther = ({content}:any) => {
             }}>
             <Typography variant="h2">Helpen wij jouw bedrijf ook <span style={{ color: fontColor.accent }}>vedr</span>?</Typography>
             <Typography>Durf jij het avontuur te gaan? Neem dan snel contact met ons op om de mogelijkheden te bespreken.</Typography>
-            <Button variant="dark" sx={{mt:'2rem'}}>Neem contact op</Button>
+            <Link href="/contact"><Button variant="dark" sx={{mt:'2rem'}}>Neem contact op</Button></Link>
         </Box>
         <Box sx={{width:{xs:'100%', md:'50%'}, mt:{xs:'3rem', md:'4rem'}}}>
             <ReviewComponent show={1} infiniteLoop>

@@ -1,14 +1,14 @@
 import { Box, Typography } from "@mui/material";
-import React, { useRef } from "react";
-import { useHover } from "usehooks-ts";
+import React from "react";
 import fontColor from "../../styles/theme/fontColor";
 
-const TitleContact = () => {
+
+const Hero = () => {
   return (
-    <Box>
-      <Typography variant="h2">Durf jij het <span style={{ color: fontColor.accent }}>avontuur</span> aan te gaan?</Typography>
+    <Box mt={'20vh'} maxWidth={{xs: '90%', sm: '100%', md: '80%', lg:'50%', xl:'50%'}} textAlign={'center'}>
+      <Typography variant="h1">Durf jij het <span style={{ color: fontColor.accent }}>avontuur</span> aan te gaan?</Typography>
     </Box>
   );
 };
 
-export default TitleContact;
+export default Hero;

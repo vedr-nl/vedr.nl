@@ -12,7 +12,7 @@ const Expertises = ({content}:any) => {
         pb: '8rem!important'
         }}>
         
-        <Box className="flex container" gap={12} flexWrap={'wrap'} m={"auto"}>
+        <Box className="flex container" gap={12} flexWrap={'wrap'} mt={'80px'}>
             {content.expertises.map((item:any) => (
                 <ExtensiveCard item={item} />
             ))}
