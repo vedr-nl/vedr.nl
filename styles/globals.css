@@ -319,6 +319,11 @@ h2 {
   width: 500px;
 }
 
+.case-image-incase {
+  width: 1080px;
+  height: 100%;
+}
+
 table {
   margin-top: 4rem;
 }
@@ -332,6 +337,9 @@ table {
   .image-detail {
     width: 440px;
   }
+  .case-image-incase {
+    width: 950px;
+  }
 }
 
 /* MD */
@@ -341,6 +349,9 @@ table {
   }
   .image-detail {
     width: 320px;
+  }
+  .case-image-incase {
+    width: 720px;
   }
 }
 
@@ -352,6 +363,9 @@ table {
   .image-detail {
     width: 450px;
   }
+  .case-image-incase {
+    width: 480px;
+  }
 }
 
 /* XS */
@@ -361,6 +375,9 @@ table {
   }
   .image-detail {
     width: 250px;
+  }
+  .case-image-incase {
+    width: 380px;
   }
 
   h2 {
