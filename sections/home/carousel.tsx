@@ -17,7 +17,7 @@ export default function Carousel({cases}:any) {
             {cases.map((object:any, index:number) => {
                 return (
                     <Box key={index}>
-                    <Box className='card-background' sx={{backgroundImage:`url(${object.fields.image.fields.file.url})`}}>
+                    <Box className='card-background' sx={{backgroundImage:`url(${object.fields.image.fields.file.url})`, backgroundSize:'cover'}}>
                         <Box className='card-content-box'>
                             <Typography className='card-content-category'>{object.fields.category}</Typography>
                             <Typography className='card-content-title' variant='h3'>{object.fields.title}</Typography>
