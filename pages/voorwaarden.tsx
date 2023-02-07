@@ -8,6 +8,13 @@ import  TitleText  from '../components/title-text'
 import Footer from '../components/footer'
 
 const Voorwaarden: NextPage = () => {
+
+  const voorwaardenContent = {
+    title: "Algemene voorwaarden",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. ",
+  };
+
+
     return (
         <div className={styles.container}>
         <Head>
@@ -33,7 +40,7 @@ const Voorwaarden: NextPage = () => {
     
           <main className={styles.main}>
           
-          <TitleText />
+          <TitleText content={voorwaardenContent} />
     
           </main>
   
