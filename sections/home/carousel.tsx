@@ -21,7 +21,7 @@ export default function Carousel({cases}:any) {
                         <Box className='card-content-box'>
                             <Typography className='card-content-category'>{object.fields.category}</Typography>
                             <Typography className='card-content-title' variant='h3'>{object.fields.title}</Typography>
-                            <Link href={object.fields.slug}><Button variant='light'>Bekijken</Button></Link>
+                            <Link href={'werk/' + object.fields.slug}><Button variant='light'>Bekijken</Button></Link>
                         </Box>
                     </Box>
                 </Box>
