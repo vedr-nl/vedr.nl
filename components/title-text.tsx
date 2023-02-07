@@ -1,8 +1,8 @@
 import { Box, Typography } from "@mui/material";
 import React from "react";
-import fontColor from "../../styles/theme/fontColor";
+import fontColor from "../styles/theme/fontColor";
 
-const TitleText = () => {
+const TitleText = ({content}:any) => {
   return (
     <>
       <Box
@@ -10,10 +10,12 @@ const TitleText = () => {
         maxWidth={{ xs: "90%", sm: "100%", md: "80%", lg: "50%", xl: "50%" }}
         textAlign={"center"}
       >
-        <Typography variant="h1">Voorwaarden</Typography>
+        <Typography variant="h1">
+        {content.title}
+        </Typography>
       </Box>
       <Box textAlign={"left"}>
-        <Typography>Hier komt beschrijving</Typography>
+        <Typography> {content.description}</Typography>
       </Box>
     </>
   );

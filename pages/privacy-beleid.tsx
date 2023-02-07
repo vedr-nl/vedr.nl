@@ -4,7 +4,7 @@ import React from 'react';
 
 import ResponsiveAppBar from '../components/responsiveAppBar'
 import styles from '../styles/Home.module.css'
-import  TitleText  from '../sections/privacy-beleid/title-text'
+import  TitleText  from '../components/title-text'
 import Footer from '../components/footer'
 
 const PrivacyBeleid: NextPage = () => {
