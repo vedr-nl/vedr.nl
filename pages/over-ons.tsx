@@ -11,7 +11,7 @@ const OverOns: NextPage = () => {
 
   const aangenaamContent = {
     title: "Aangenaam",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. ",
+    description: "Wij zijn goed in het maken van websites en willen jou daar graag bij helpen. Samen met jou gaan we het avontuur aan om je wensen te realiseren en uit te breiden naar een website die werkt op alle devices, SEO geoptimaliseerd is en snelle laadtijden heeft. Naast het bouwen van websites bieden wij ook de mogelijkheid om deze te hosten.",
     employees: [
       {name: "Jarno Bakker", description: "Deze tekst toont alleen als je over de foto heen hovert."},
       {name: "Joey de Jonge", description: "Deze tekst toont alleen als je over de foto heen hovert."}
@@ -20,19 +20,19 @@ const OverOns: NextPage = () => {
 
   const visieMissieContent = {
     values: [
-      {title: "Onze missie", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla."},
-      {title: "Onze visie", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla."}
+      {title: "Onze missie", description: "Wij willen graag ondernemers helpen op gebied van bereik door middel van een website. Aangezien alles tegenwoordig via internet gebeurd, is een website sinds een aantal jaar het nieuwe visitekaartje."},
+      {title: "Onze visie", description: "We doen er alles aan om het gehele traject zo interessant mogelijk te maken en de klant er zo veel mogelijk erbij te betrekken. Hierdoor is het eindproduct geheel naar wens, precies zoals de klant het voor ogen had."}
   ]};
 
   const aanpakContent = {
     image: { src: "/aanpak.svg", alt: "Aanpak bij Vedr" },
-    intro: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium.",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    intro: "Pas wanneer jij tevreden bent, zit ons werk er op. Nadien ondersteunen we je graag verder.",
+    description: "Wij maken jouw wensen tot werkelijkheid. Jouw idee is ons streven. Samen gaan we aan de slag om al je wensen te realiseren.",
     points: [
-      { title: "1. Analyseren", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. " },
-      { title: "2. Gesprek", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. " },
-      { title: "3. Realisatie", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. " },
-      { title: "4. Oplevering", description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. " },
+      { title: "1. Analyseren", description: "We gaan aan de hand van jouw verzoek analyseren wat het beste voor jou zal werken en stellen een offerte op." },
+      { title: "2. Gesprek", description: "We laten aan jou weten wat wij hebben gevonden en bespreken of we de geschikte partij zijn voor elkaar." },
+      { title: "3. Realisatie", description: "Na akkoord gaan wij aan de slag en proberen we je versteld te laten staan van het eindresultaat!" },
+      { title: "4. Oplevering", description: "Eenmaal klaar bespreken we met jou of dit is wat je voor ogen had. Niet het geval? Dan passen we dat graag aan!" },
     ]
   }
 
