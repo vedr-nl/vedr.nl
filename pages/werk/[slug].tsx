@@ -150,7 +150,7 @@ const Werk: NextPage = ({cases, reviews}:any) => {
         <main className={styles.main}>
           <Hero content={heroContent} />
           <IconNextToText content={infoContent} />
-          <Box className="case-category-box" bgcolor={colors.primary['500']} color={fontColors.secondary}>
+          <Box className="case-category-box" bgcolor={'#fafafa'} fontWeight={600}>
             <Typography>{category}</Typography>
           </Box>
 
