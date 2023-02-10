@@ -29,7 +29,7 @@ const PrivacyBeleid: NextPage = ({privacyterms}:any) => {
     return (
         <div className={styles.container}>
         <Head>
-          <title>Privacy beleid| Vedr - Internetbureau in Zeeland</title>
+          <title>Privacy beleid | Vedr - Internetbureau in Zeeland</title>
           <meta name="description" content="Aangenaam! Wij zijn Jarno en Joey en onze passie ligt bij computers. Wij zijn goed in het maken van websites en willen jou daar graag bij helpen."/>
           <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
           <meta property="og:locale" content="nl_NL"/>
