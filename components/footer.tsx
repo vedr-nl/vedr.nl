@@ -5,7 +5,7 @@ import Link from "next/link";
 export default function Footer() {
 
     return (
-    <Box sx={{maxWidth:'85%', margin:'auto', mt:'2rem'}}>
+    <Box className="container" sx={{maxWidth:'85%', margin:'auto', mt:'2rem'}}>
         <Box sx={{
             display:'flex', 
             justifyContent:'space-between',

@@ -27,7 +27,7 @@ const Aanpak = ({ content }: any) => {
         m: "auto"
       }}
       >
-        <Box sx={{ width: { xs: "100%", lg: "60%" }, mt: {xs: "-30%", lg: "-15%"}, mb: '3rem' }}>
+        <Box sx={{ width: { xs: "100%", lg: "60%" }, mt: {xs: "-30%", lg: "-20%", xl: "-17%"}, mb: '3rem' }}>
           <Box width={'100%'} height={{xs:'400px', md: '500px', lg: '600px', xl: '900px'}} className="image-box-no-specified-height">
             <Image
               src={content.image.src}

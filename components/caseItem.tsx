@@ -17,8 +17,8 @@ const CaseItem = ({content, index}:any) => {
                 <img className='image-detail' src={content.fields.image.fields.file.url} alt={'test'}/>
             </Box>
             <Box width={'60%'}>
-                <Box ml={'1rem'} bgcolor={colors.primary['500']} className="case-category-box" width={{xs:'100%', md:'50%'}}>
-                    <Typography color={fontColors.secondary}>{content.fields.category}</Typography>
+                <Box ml={'1rem'} bgcolor={"#fafafa"}  className="case-category-box" width={{xs:'100%', md:'50%'}}>
+                    <Typography fontWeight={600}>{content.fields.category}</Typography>
                 </Box>
                 <Box ml={'0.8rem'}>
                     <Typography variant="h2" mt={'2rem'}>{content.fields.title}</Typography>
@@ -37,8 +37,8 @@ const CaseItem = ({content, index}:any) => {
                 <img className='image-detail' src={content.fields.image.fields.file.url} alt={content.fields.image.fields.title}/>
             </Box>
             <Box>
-                <Box bgcolor={colors.primary['500']} className="case-category-box" width={{xs:'100%', md:'50%'}}>
-                    <Typography color={fontColors.secondary}>{content.fields.category}</Typography>
+                <Box bgcolor={"#fafafa"} className="case-category-box" mt={'2rem'} width={{xs:'100%', md:'50%'}}>
+                    <Typography fontWeight={600}>{content.fields.category}</Typography>
                 </Box>
                 <Box>
                     <Typography variant="h2" mt={'2rem'}>{content.fields.title}</Typography>
