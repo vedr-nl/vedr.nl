@@ -23,11 +23,6 @@ export async function getStaticProps() {
 
 const Voorwaarden: NextPage = ({legalterms}:any) => {
 
-console.log(legalterms);
-
-
-
-
 
     return (
         <div className={styles.container}>

@@ -6,14 +6,25 @@ import ResponsiveAppBar from '../components/responsiveAppBar'
 import styles from '../styles/Home.module.css'
 import  TitleText  from '../components/title-text'
 import Footer from '../components/footer'
+import { client } from '../utility/useContentful';
 
-const PrivacyBeleid: NextPage = () => {
+export async function getStaticProps() {
+  const privacyterms = await client.getEntries({
+    content_type: "privacyterms",
+  });
 
 
-  const privacyBeleidContent = {
-    title: "Privacy Beleid",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. ",
+  return {
+    props: {
+      privacyterms: privacyterms.items,
+    },
   };
+}
+
+const PrivacyBeleid: NextPage = ({privacyterms}:any) => {
+
+
+ 
 
     return (
         <div className={styles.container}>
@@ -40,7 +51,7 @@ const PrivacyBeleid: NextPage = () => {
     
           <main className={styles.main}>
           
-          <TitleText content={privacyBeleidContent} />
+          <TitleText content={privacyterms[0].fields} />
     
           </main>
   
