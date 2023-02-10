@@ -6,13 +6,27 @@ import ResponsiveAppBar from '../components/responsiveAppBar'
 import styles from '../styles/Home.module.css'
 import  TitleText  from '../components/title-text'
 import Footer from '../components/footer'
+import { client } from '../utility/useContentful';
 
-const Voorwaarden: NextPage = () => {
+export async function getStaticProps() {
+  const legalterms = await client.getEntries({
+    content_type: "legalterms",
+  });
 
-  const voorwaardenContent = {
-    title: "Algemene voorwaarden",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. ",
+
+  return {
+    props: {
+      legalterms: legalterms.items,
+    },
   };
+}
+
+const Voorwaarden: NextPage = ({legalterms}:any) => {
+
+console.log(legalterms);
+
+
+
 
 
     return (
@@ -40,7 +54,7 @@ const Voorwaarden: NextPage = () => {
     
           <main className={styles.main}>
           
-          <TitleText content={voorwaardenContent} />
+          <TitleText content={legalterms[0].fields} />
     
           </main>
   
