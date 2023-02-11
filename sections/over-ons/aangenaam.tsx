@@ -29,7 +29,7 @@ const Aangenaam = ({ content }: any) => {
         onMouseEnter={() => setCardIsShown({status:true, element:index})}
         onMouseLeave={() => setCardIsShown({status:false, element:index})}
         sx={{
-          backgroundImage: `url(${"https://www.seekpng.com/png/detail/110-1100707_person-avatar-placeholder.png"})`,
+          backgroundImage: `url(${object.image.src})`,
           maxWidth: {xs: '100%', lg: '300px'},
         }}>
           <Zoom in={cardIsShown.status == true && cardIsShown.element == index} unmountOnExit>

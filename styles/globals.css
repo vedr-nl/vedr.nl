@@ -214,9 +214,10 @@ th>p {
 }
 
 .employee-background-box {
-  width: 800px;
+  width: 1200px;
   height: 400px;
   background-repeat: no-repeat;
+  background-size: cover;
   border-radius: 10px;
   position: relative;
   justify-content: space-between;
@@ -224,8 +225,13 @@ th>p {
 
 .employee-details-box {
   position: absolute;
-  bottom: 20px;
+  bottom: 0px;
   padding-left: 2rem;
+  padding-bottom: 1rem;
+  padding-top: 2rem;
+  border-radius: 10px;
+  width: 100%;
+  background: #fff;
 }
 
 .employee-details-title {
