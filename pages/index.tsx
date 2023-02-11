@@ -64,13 +64,13 @@ const Home: NextPage = ({reviews, cases}:any) => {
   return (
     <div className={styles.container}>
       <Head>
-        <title>Home | Vedr - Internetbureau in Zeeland</title>
-        <meta name="description" content="Aangenaam! Wij zijn Jarno en Joey en onze passie ligt bij computers. Wij zijn goed in het maken van websites en willen jou daar graag bij helpen."/>
+        <title>Internetbureau in Zeeland | Voor websites en applicaties - Vedr</title>
+        <meta name="description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
         <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
         <meta property="og:locale" content="nl_NL"/>
         <meta property="og:type" content="website"/>
-        <meta property="og:title" content="Home | Vedr - Internetbureau in Zeeland"/>
-        <meta property="og:description" content="Aangenaam! Wij zijn Jarno en Joey en onze passie ligt bij computers. Wij zijn goed in het maken van websites en willen jou daar graag bij helpen."/>
+        <meta property="og:title" content="Internetbureau in Zeeland | Voor websites en applicaties - Vedr"/>
+        <meta property="og:description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
         <meta property="og:url" content="https://vedr.nl/"/>
         <meta property="og:site_name" content="Vedr"/>
         <meta property="og:image" content="/icon-rond.svg"/>

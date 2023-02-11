@@ -13,13 +13,13 @@ const Succes: NextPage = () => {
     return (
       <div className={styles.container}>
       <Head>
-        <title>Succes | Vedr - Internetbureau in Zeeland</title>
-        <meta name="description" content="Aangenaam! Wij zijn Jarno en Joey en onze passie ligt bij computers. Wij zijn goed in het maken van websites en willen jou daar graag bij helpen."/>
+        <title>Gelukt! | Vedr - Internetbureau in Zeeland</title>
+        <meta name="description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
         <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
         <meta property="og:locale" content="nl_NL"/>
         <meta property="og:type" content="website"/>
-        <meta property="og:title" content="Succes | Vedr - Internetbureau in Zeeland"/>
-        <meta property="og:description" content="Aangenaam! Wij zijn Jarno en Joey en onze passie ligt bij computers. Wij zijn goed in het maken van websites en willen jou daar graag bij helpen."/>
+        <meta property="og:title" content="Gelukt! | Vedr - Internetbureau in Zeeland"/>
+        <meta property="og:description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
         <meta property="og:url" content="https://vedr.nl/succes"/>
         <meta property="og:site_name" content="Vedr"/>
         <meta property="og:image" content="/icon-rond.svg"/>
@@ -28,6 +28,7 @@ const Succes: NextPage = () => {
         <meta property="og:image:height" content="500"/>
         <meta property="og:image:alt" content="Logo Vedr Rond"/>
         <meta property="og:image:type" content="vector"/>
+        <meta name="robots" content="noindex"/>
         <link rel="canonical" href="https://vedr.nl/succes"></link>
         <link rel="icon" href="/icon-rond.svg" />
         </Head>

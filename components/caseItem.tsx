@@ -12,6 +12,7 @@ const CaseItem = ({content, index}:any) => {
     return (
         <>
         {greaterThanMed ? 
+            <Link href={'werk/' + content.fields.slug}>
             <Box className="text-parent-box" display={'flex!important'} mt={'8rem'} gap={12} key={index} flexDirection={isEven ? {flexDirection:'row'} : {flexDirection:'row-reverse'}}>
             <Box width={'40%'}>
                 <img className='image-detail' src={content.fields.image.fields.file.url} alt={'test'}/>
@@ -30,8 +31,9 @@ const CaseItem = ({content, index}:any) => {
                     <Link href={'werk/' + content.fields.slug}><Button variant="text"><Unicons.UilAngleRightB width="30px" height="30px" style={{ color: "#FF6565" }} />Bekijken</Button></Link>
                 </Box>
             </Box>
-        </Box>:
+        </Box></Link>:
         
+        <Link href={'werk/' + content.fields.slug}>
         <Box className="text-parent-box" display={'inline-block!important'} mt={'8rem'} gap={12} key={index} flexDirection={'column'}>
             <Box>
                 <img className='image-detail' src={content.fields.image.fields.file.url} alt={content.fields.image.fields.title}/>
@@ -50,7 +52,8 @@ const CaseItem = ({content, index}:any) => {
                 <Link href={'werk/' + content.fields.slug}><Button variant="text"><Unicons.UilAngleRightB width="30px" height="30px" style={{ color: "#FF6565" }} />Bekijken</Button></Link>
                 </Box>
             </Box>
-        </Box>  
+        </Box>
+        </Link>  
         }   
         
         </>

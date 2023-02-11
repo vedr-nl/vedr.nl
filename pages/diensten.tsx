@@ -24,7 +24,7 @@ export async function getStaticProps() {
 const Diensten: NextPage = ({reviews}:any) => {  
 
   const heroContent = {
-    title: "Als internetbureau zijn wij thuis in het realiseren van websites en webshops, het designen en onderhouden van websites en we bieden een sterke webhosting aan.",
+    title: "Wij zijn goed in het creëren van prachtige websites, webshops en kwalitatieve webapplicaties.",
   };
 
   const expertisesContent = {
@@ -43,7 +43,7 @@ const Diensten: NextPage = ({reviews}:any) => {
         id: "webshops",
         image: {src: "/icons/webshop-icon.svg", alt:"Webshop icon"},
         title: "Webshop ontwikkeling",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+        description: "Producten online verkopen? Dan ben je waarschijnlijk op zoek naar een mooie webshop! Wij bouwen de mooiste webshops met WooCommerce of Shopify.",
         pageItems: [
           {label: "WooCommerce", url: "/webshop/woocommerce"},
           {label: "Shopify", url: "/webshop/shopify"}
@@ -53,7 +53,7 @@ const Diensten: NextPage = ({reviews}:any) => {
         id: "webbeheer",
         image: {src: "/icons/webmaster-icon.svg", alt:"Webmaster icon"},
         title: "Website beheer",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+        description: "Wij helpen jou met het beheren van je website. We zijn verantwoordelijk voor de oplossing van technische problemen van de site.",
         pageItems: [
           {label: "Webbeheer", url: "/website/webbeheer"}
         ],
@@ -62,7 +62,7 @@ const Diensten: NextPage = ({reviews}:any) => {
         id: "applicaties",
         image: {src: "/icons/webdevelopment-icon.svg", alt:"Web Development icon"},
         title: "Web development",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+        description: "Heb jij een idee voor een digitaal product of oplossing dat je wilt laten uitwerken tot werkelijkheid? Wij van Vedr helpen je graag verder. ",
         pageItems: [
           {label: "Applicatie op maat", url: "/applicaties/op-maat"}
         ],
@@ -71,7 +71,7 @@ const Diensten: NextPage = ({reviews}:any) => {
         id: "webdesign",
         image: {src: "/icons/webdesign-icon.svg", alt:"Webdesign icon"},
         title: "Webdesign",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+        description: "Het ontwerpen van een website doen wij graag. We houden rekening met de laatste trends en zorgen voor een hoge gebruiksvriendelijkheid.",
         pageItems: [
           {label: "Website design", url: "/website/webdesign"}
         ],
@@ -80,7 +80,7 @@ const Diensten: NextPage = ({reviews}:any) => {
         id: "hosting",
         image: {src: "/icons/hosting-icon.svg", alt:"Hosting icon"},
         title: "Webhosting",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+        description: "Om bezoekers je website te kunnen laten zien, moet deze online staan. Wij bieden verschillende plannen aan, waar je jouw website op kan hosten voor een lage prijs!",
         pageItems: [
           {label: "Website hosting", url: "/website/hosting"}
         ],
@@ -91,13 +91,13 @@ const Diensten: NextPage = ({reviews}:any) => {
   return (
     <div className={styles.container}>
       <Head>
-        <title>Diensten | Vedr - Internetbureau in Zeeland</title>
-        <meta name="description" content="Aangenaam! Wij zijn Jarno en Joey en onze passie ligt bij computers. Wij zijn goed in het maken van websites en willen jou daar graag bij helpen."/>
+        <title>Wat we voor je kunnen doen | Vedr - Internetbureau in Zeeland</title>
+        <meta name="description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
         <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
         <meta property="og:locale" content="nl_NL"/>
         <meta property="og:type" content="website"/>
-        <meta property="og:title" content="Diensten | Vedr - Internetbureau in Zeeland"/>
-        <meta property="og:description" content="Aangenaam! Wij zijn Jarno en Joey en onze passie ligt bij computers. Wij zijn goed in het maken van websites en willen jou daar graag bij helpen."/>
+        <meta property="og:title" content="Wat we voor je kunnen doen | Vedr - Internetbureau in Zeeland"/>
+        <meta property="og:description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
         <meta property="og:url" content="https://vedr.nl/diensten"/>
         <meta property="og:site_name" content="Vedr"/>
         <meta property="og:image" content="/icon-rond.svg"/>

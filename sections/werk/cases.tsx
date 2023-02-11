@@ -3,9 +3,9 @@ import React from "react";
 import CaseItem from "../../components/caseItem";
 
 
-export default function Cases({content, cases}:any) {
+export default function Cases({cases}:any) {
   return (
-    <Box mt={'-8rem'} width={'70%'}>
+    <Box mt={'-8rem'} width={'70%'} className="container">
     {cases.map((object:any, index:number) => {
     return(
     <CaseItem content={object} index={index} />

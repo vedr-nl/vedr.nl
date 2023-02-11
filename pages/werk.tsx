@@ -28,26 +28,19 @@ export async function getStaticProps() {
 const Werk: NextPage = ({cases, reviews}:any) => {
 
   const heroContent = {
-    title: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
-  };
-
-  const casesContent = {
-      image: { src: "/cases.svg", alt: "Cases bij Vedr" },
-      description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
-      bekijken: [{label:'Websites', link:'/diensten#websites'}],
-  }
-    
+    title: "Graag delen we onze gemaakte projecten met jou! Neem een kijkje hieronder om te ontdekken of wij misschien ook voor jou iets kunnen betekenen.",
+  };    
  
     return (
       <div className={styles.container}>
       <Head>
-        <title>Werk | Vedr - Internetbureau in Zeeland</title>
-        <meta name="description" content="Aangenaam! Wij zijn Jarno en Joey en onze passie ligt bij computers. Wij zijn goed in het maken van websites en willen jou daar graag bij helpen."/>
+        <title>Deze projecten gingen jou voor | Vedr - Internetbureau in Zeeland</title>
+        <meta name="description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
         <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
         <meta property="og:locale" content="nl_NL"/>
         <meta property="og:type" content="website"/>
-        <meta property="og:title" content="Werk | Vedr - Internetbureau in Zeeland"/>
-        <meta property="og:description" content="Aangenaam! Wij zijn Jarno en Joey en onze passie ligt bij computers. Wij zijn goed in het maken van websites en willen jou daar graag bij helpen."/>
+        <meta property="og:title" content="Deze projecten gingen jou voor | Vedr - Internetbureau in Zeeland"/>
+        <meta property="og:description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
         <meta property="og:url" content="https://vedr.nl/werk"/>
         <meta property="og:site_name" content="Vedr"/>
         <meta property="og:image" content="/icon-rond.svg"/>
@@ -64,7 +57,7 @@ const Werk: NextPage = ({cases, reviews}:any) => {
         <main className={styles.main}>
         
         <Hero content={heroContent}/>
-        <Cases content={casesContent} cases={cases} />
+        <Cases cases={cases} />
         <HelpCompanyFurther content={reviews}/>
   
   
