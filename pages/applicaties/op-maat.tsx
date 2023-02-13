@@ -10,7 +10,8 @@ import Information from '../../sections/general/information'
 import HelpCompanyFurther from '../../sections/home/help-company-further';
 import ExtraInformation from '../../sections/general/extraInformation';
 import React from 'react';
-import { Box, Grid, Typography } from '@mui/material';
+import { Box, Grid, Typography, useMediaQuery, useTheme } from '@mui/material';
+import Image from 'next/image';
 
 export async function getStaticProps() {
   const reviews = await client.getEntries({
@@ -28,14 +29,14 @@ const OpMaat: NextPage = ({reviews}:any) => {
 
   const heroContent = {
     title: "Applicatie op maat",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    description: "Wij leveren maatwerk software om processen binnen jouw bedrijf makkelijker of beter te maken",
   };
 
   const informationContent = {
     titleLeft: "Wat we doen",
-    descriptionLeft: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionLeft: "Heb jij een idee voor een digitaal product dat je wilt laten uitwerken tot werkelijkheid? Wij kunnen je daarbij helpen. We zijn goed in het ontwikkelen van software en gebruiken daarvoor onze programmeerkennis van .NET, Angular en React. Ook staan we voor je klaar om een design te maken, volledig op maat. We vinden niks belangrijker dan kwaliteit en goed contact met onze klanten, daarom houden we tijdens de realisatie en nadien nauw contact over de ontwikkelingen binnen het project.",
     titleRight: "Voor wie",
-    descriptionRight: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionRight: "Voor ondernemers die toe zijn aan ideeën hebben die een maatwerk oplossing vereisen. Lees zeker eens wat we voor je kunnen doen hieronder en neem vrijblijvend contact met ons op om het project te bespreken.",
   };
   
   const extraInformationContent = {
@@ -43,6 +44,9 @@ const OpMaat: NextPage = ({reviews}:any) => {
     intro: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
     description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. "  
   };
+
+  const theme = useTheme();
+  const greaterThanMed = useMediaQuery(theme.breakpoints.up("lg"));
 
   return (
     <div className={styles.container}>
@@ -71,6 +75,17 @@ const OpMaat: NextPage = ({reviews}:any) => {
         <Hero content={heroContent}></Hero>
         <Information content={informationContent} />
         <ExtraInformation content={extraInformationContent} />
+
+        {greaterThanMed ? 
+        <Box width={'1200px'} height={'1000px'} className="image-box-no-specified-height">
+          <Image src={"/werkwijze.svg"} alt={"Werkwijze bij Vedr voor een applicatie op maat"} fill></Image>
+        </Box>:   
+        <Box width={{xs:'350px', sm:'450px', md:'600px', lg: '900px'}} height={'600px'} className="image-box-no-specified-height">
+          <Image src={"/mobile-werkwijze.svg"} alt={"Werkwijze bij Vedr voor een applicatie op maat"} fill></Image>
+        </Box>
+        }   
+
+
         
         <HelpCompanyFurther content={reviews} />
       </main>
