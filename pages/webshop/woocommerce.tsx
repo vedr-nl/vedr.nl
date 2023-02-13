@@ -26,14 +26,19 @@ const WooCommerce: NextPage = ({reviews}:any) => {
 
   const heroContent = {
     title: "WooCommerce webshop",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    description: "Ideaal om te gebruiken in combinatie met een Wordpress website",
   };
 
   const informationContent = {
     titleLeft: "Wat we doen",
-    descriptionLeft: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionLeft: 
+    `Producten online verkopen? Dan ben je waarschijnlijk op zoek naar een mooie webshop! Wij maken onze webshops instapklaar in WordPress met WooCommerce, zo is de webshop makkelijk te beheren.\n
+    Eerst gaan we samen met jou kijken welke stijl je de webshop wilt geven, zodat deze mooi aansluit op je bedrijf. Vervolgens gaan wij nog wat vragen stellen over hoe jij je producten wilt verkopen, zodat wij alle instellingen naar wens kunnen configureren.\n
+    Ook zorgen wij dat al je producten netjes op de webshop geplaatst worden en we geven we je een uitleg over de basics. Denk hierbij aan het aanpassen, toevoegen en verwijderen van producten.\n
+    Ben je benieuwd wat we voor je kunnen betekenen? Neem dan nu contact met ons op om een vrijblijvende offerte te ontvangen!
+    `,    
     titleRight: "Voor wie",
-    descriptionRight: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionRight: "Voor ondernemers die een grote en stabiele webshop willen met een gespecialiseerd design. Daarnaast geef WooCommerce genoeg mogelijkheden om uit te breiden in de toekomst.",
   };
   
   return (

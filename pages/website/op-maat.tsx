@@ -9,6 +9,7 @@ import Footer from '../../components/footer'
 import Hero from '../../sections/general/hero'
 import Information from '../../sections/general/information'
 import HelpCompanyFurther from '../../sections/home/help-company-further';
+import { Box, Typography, Grid } from '@mui/material';
 
 export async function getStaticProps() {
   const reviews = await client.getEntries({
@@ -26,15 +27,24 @@ const OpMaat: NextPage = ({reviews}:any) => {
 
   const heroContent = {
     title: "Website op maat",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    description: "Laat ons je overtuigen om te kiezen voor de hoogste kwaliteit",
   };
 
   const informationContent = {
     titleLeft: "Wat we doen",
-    descriptionLeft: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionLeft: "Allereerst gaan we luisteren naar wat jij voor ogen hebt. Hier maken wij een prachtig design voor, dat uniek is en naar wens. Deze website realiseren wij, zodat deze er uitziet als op het design. We werken niet met WordPress, maar bouwen de website vanaf nul met code. We zorgen dat jij zonder technische kennis secties op de website kan aanpassen.",
     titleRight: "Voor wie",
-    descriptionRight: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionRight: "Wij raden dit type website aan, wanneer jij de volgende stap wilt zetten met je bedrijf en je jezelf graag wilt onderscheiden van concurrentie. Een snelle website brengt vele voordelen met zich mee. Ook bied een website op maat veel uitbreidingsmogelijkheden voor in de toekomst.",
   };
+
+  const benefitsContent = {
+    benefits: [
+      {title: "1. Snelheid", description: "Wij bouwen onze websites met het framework Next.js, dit is onvoorstelbaar snel. Zeker als je dit gaat vergelijken met een site gebouwd in WordPress. Snelheid is erg belangrijk voor je ranking in de Google resultaten, maar ook voor de website bezoekers! Als het te lang duurt voor een site laad, haken veel mensen af, waardoor je mogelijk klanten misloopt. Nog een voordeel aan Next.js is dat het gebruik maakt van voordelige caching. Caching slaat de website op in je cookies, zodat niet elke keer alle content opnieuw moet worden opgehaald. Dit is in WordPress ook zo, maar elke keer worden er alsnog een hoop functies aangeroepen die je site drastisch vertragen. Google meet de snelheid, van een goed gebouwde WordPress website, tussen de 50-80 op prestatie, terwijl een Next.js website al snel tussen de 85-100 ligt!"},
+      {title: "2. Onderhoud", description: "Wij bouwen onze websites met het framework Next.js, dit is onvoorstelbaar snel. Zeker als je dit gaat vergelijken met een site gebouwd in WordPress. Snelheid is erg belangrijk voor je ranking in de Google resultaten, maar ook voor de website bezoekers! Als het te lang duurt voor een site laad, haken veel mensen af, waardoor je mogelijk klanten misloopt. Nog een voordeel aan Next.js is dat het gebruik maakt van voordelige caching. Caching slaat de website op in je cookies, zodat niet elke keer alle content opnieuw moet worden opgehaald. Dit is in WordPress ook zo, maar elke keer worden er alsnog een hoop functies aangeroepen die je site drastisch vertragen. Google meet de snelheid, van een goed gebouwde WordPress website, tussen de 50-80 op prestatie, terwijl een Next.js website al snel tussen de 85-100 ligt!"}, 
+      {title: "3. Gemak", description: "Wij bouwen onze websites met het framework Next.js, dit is onvoorstelbaar snel. Zeker als je dit gaat vergelijken met een site gebouwd in WordPress. Snelheid is erg belangrijk voor je ranking in de Google resultaten, maar ook voor de website bezoekers! Als het te lang duurt voor een site laad, haken veel mensen af, waardoor je mogelijk klanten misloopt. Nog een voordeel aan Next.js is dat het gebruik maakt van voordelige caching. Caching slaat de website op in je cookies, zodat niet elke keer alle content opnieuw moet worden opgehaald. Dit is in WordPress ook zo, maar elke keer worden er alsnog een hoop functies aangeroepen die je site drastisch vertragen. Google meet de snelheid, van een goed gebouwde WordPress website, tussen de 50-80 op prestatie, terwijl een Next.js website al snel tussen de 85-100 ligt!"}, 
+      {title: "4. Uniek", description: "Wij bouwen onze websites met het framework Next.js, dit is onvoorstelbaar snel. Zeker als je dit gaat vergelijken met een site gebouwd in WordPress. Snelheid is erg belangrijk voor je ranking in de Google resultaten, maar ook voor de website bezoekers! Als het te lang duurt voor een site laad, haken veel mensen af, waardoor je mogelijk klanten misloopt. Nog een voordeel aan Next.js is dat het gebruik maakt van voordelige caching. Caching slaat de website op in je cookies, zodat niet elke keer alle content opnieuw moet worden opgehaald. Dit is in WordPress ook zo, maar elke keer worden er alsnog een hoop functies aangeroepen die je site drastisch vertragen. Google meet de snelheid, van een goed gebouwde WordPress website, tussen de 50-80 op prestatie, terwijl een Next.js website al snel tussen de 85-100 ligt!"}, 
+    ]
+  }
   
   return (
     <div className={styles.container}>
@@ -62,6 +72,20 @@ const OpMaat: NextPage = ({reviews}:any) => {
       <main className={styles.main}>
         <Hero content={heroContent}></Hero>
         <Information content={informationContent} />
+
+        <Box className="container" sx={{margin:'auto', mt:'8rem', pl: { xs: '20px', sm: '120px' }, pr: { xs: '20px', sm: '120px' },}}>
+          <Typography variant='h2'>De voordelen</Typography>
+          <Grid container spacing={6}>
+          {benefitsContent.benefits.map((item:any) => (
+            <Grid item xs={12} md={6}>
+              <Typography variant='h3'>{item.title}</Typography>
+              <Typography>{item.description}</Typography>
+            </Grid>
+          ))}
+          </Grid>
+        </Box>
+
+
         <HelpCompanyFurther content={reviews} />
       </main>
 

@@ -28,20 +28,20 @@ const WebBeheer: NextPage = ({reviews}:any) => {
 
   const heroContent = {
     title: "Website beheer",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    description: "Laat ons je het werk uit handen nemen",
   };
 
   const informationContent = {
     titleLeft: "Wat we doen",
-    descriptionLeft: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionLeft: "Een webmaster is de beheerder van een website. Hij of zij maakt de pagina’s van een site en onderhoudt ze. Een webmaster is verantwoordelijk voor de oplossing van technische problemen van de site en vaak ook voor de inhoud ervan.",
     titleRight: "Voor wie",
-    descriptionRight: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionRight: "Ben jij een drukke ondernemer die geen zin en/of tijd heeft om zijn website te onderhouden, dan helpen wij jou graag!",
   };
 
   const extraInformationContent = {
     title: "Wat we je aanbieden",
-    intro: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. "  
+    intro: "We halen het werk uit handen met de webmaster rol. Zo heb jij meer tijd voor jouw bedrijf.",
+    description: "De webmaster zorgt ervoor dat de website up-to-date blijft en eventuele problemen met de website worden opgelost. Ook doen we kleine aanpassingen naar wens. Onder kleine aanpassingen moet je denken aan foto’s aanpassen, tekst aanpassen en eventueel kleine aanpassing aan een pagina."  
   };
   
   return (

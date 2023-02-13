@@ -10,6 +10,7 @@ import Information from '../../sections/general/information'
 import HelpCompanyFurther from '../../sections/home/help-company-further';
 import ExtraInformation from '../../sections/general/extraInformation';
 import React from 'react';
+import { Box, Grid, Typography } from '@mui/material';
 
 export async function getStaticProps() {
   const reviews = await client.getEntries({
@@ -70,6 +71,7 @@ const OpMaat: NextPage = ({reviews}:any) => {
         <Hero content={heroContent}></Hero>
         <Information content={informationContent} />
         <ExtraInformation content={extraInformationContent} />
+        
         <HelpCompanyFurther content={reviews} />
       </main>
 

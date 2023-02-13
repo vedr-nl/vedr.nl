@@ -28,15 +28,16 @@ const Information = ({content}:any) => {
             className="child-box container"
             sx={{
                 m: 'auto',
-                flexDirection: { xs: 'column', md: 'row' }
+                flexDirection: { xs: 'column', md: 'row' },
+                whiteSpace: 'pre-line'
             }}>
 
-            <Box>
+            <Box width={{xs:'100%', md:'50%'}}>
                 <Typography variant="h2" color={fontColor.secondary}>{content.titleLeft}</Typography>
                 <Typography color={fontColor.secondary}>{content.descriptionLeft}</Typography>
             </Box>
 
-            <Box>
+            <Box width={{xs:'100%', md:'50%'}}>
                 <Typography variant="h2" color={fontColor.secondary}>{content.titleRight}</Typography>
                 <Typography color={fontColor.secondary}>{content.descriptionRight}</Typography>
             </Box>

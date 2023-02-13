@@ -26,14 +26,19 @@ const Wordpress: NextPage = ({reviews}:any) => {
 
   const heroContent = {
     title: "Wordpress website",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    description: "Een van de meest gebruikte opties voor het realiseren van websites",
   };
 
   const informationContent = {
     titleLeft: "Wat we doen",
-    descriptionLeft: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionLeft: 
+    `Het voordeel van een WordPress website is, is dat deze beheerbaar is. Wat wil dat zeggen? Na het opleveren van de website kun je zelf erg gemakkelijk zonder programmeerkunsten tekst aanpassen of afbeeldingen wijzigen.\n
+    Met WordPress bouwen wij overigens ook in korte tijd kwalitatieve websites voor een laag tarief. We geven je dan keuze uit een groot aantal templates, dit zijn vooraf gemaakte websites, die we dan voor jou aanpassen naar wens.\n
+    Wil je liever een wat geavanceerdere website, die er net een tikje meer uitspringt dan de normale websites, dan kun je ook kiezen om samen met ons je website geheel naar wens te designen. We bouwen dan deze vanaf nul op tot een prachtige website!\n
+    Klinkt dit voor jou interessant? Neem dan nu contact met ons op om een vrijblijvende offerte te ontvangen!
+    `,
     titleRight: "Voor wie",
-    descriptionRight: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionRight: "Een Wordpress website is de beste optie voor ondernemers die graag zelf hun website willen onderhouden. Het is daarnaast ook de goedkoopste optie met de snelste levertijd.",
   };
   
   return (

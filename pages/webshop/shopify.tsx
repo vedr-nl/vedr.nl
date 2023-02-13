@@ -26,14 +26,19 @@ const Shopify: NextPage = ({reviews}:any) => {
 
   const heroContent = {
     title: "Shopify webshop",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    description: "Zonder zorgen starten met een webshop",
   };
 
   const informationContent = {
     titleLeft: "Wat we doen",
-    descriptionLeft: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionLeft: 
+    `Ben jij een beginnend ondernemer die online wilt gaan verkopen? Dan is Shopify misschien wel interessant voor jou! Eenvoudig, snel en overzichtelijk, dat is waar je aan moet denken bij Shopify. We maken onze webshops instapklaar, zo kan je gelijk live na oplevering!.\n
+    Het enige wat we van jou is een mening, wij geven namelijk een honderdtal template opties waar je uit kan kiezen. Dit zal de globale uitstraling beslissen van de webshop. Wij werken met templates, omdat dit snel resultaat bied en jij minder betaald. Heb je toch liever een webshop die geheel naar eigen design is, volledig is opgebouwd door ons? Bekijk dan eens onze dienst Woocommerce.\n
+    Heb jij een webshop nodig met niet al teveel fancy functionaliteiten, dan is Shopify de beste keuze voor jou! Wil je graag nog eens wat meer info horen over de verschillen tussen WooCommerce en Shopify? Neem dan contact met ons op, wij geven je graag meer informatie.\n
+    Ben je benieuwd wat we voor je kunnen betekenen? Neem dan nu contact met ons op om een vrijblijvende offerte te ontvangen!
+    `,       
     titleRight: "Voor wie",
-    descriptionRight: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionRight: "Ben jij een startende ondernemer en wil je graag een kleine webshop beginnen? Dan is Shopify de beste optie voor jou. Door de gemakkelijke gebruiksvriendelijkheid voeg jij zonder probleem nieuwe producten toe en is het bijhouden van de voorraad geen enkel probleem.",
   };
   
   

@@ -18,7 +18,7 @@ const CaseItem = ({content, index}:any) => {
                 <img className='image-detail' src={content.fields.image.fields.file.url} alt={'test'}/>
             </Box>
             <Box width={'60%'}>
-                <Box ml={'1rem'} mt={'0rem!important'} bgcolor={"#fafafa"}  className="case-category-box" width={{xs:'100%', md:'50%'}}>
+                <Box ml={'1rem'} mt={'0rem!important'} bgcolor={"#fafafa"}  className="case-category-box" width='max-content'>
                     <Typography fontWeight={600}>{content.fields.category}</Typography>
                 </Box>
                 <Box ml={'0.8rem'}>
