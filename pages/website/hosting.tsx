@@ -32,7 +32,7 @@ const Hosting: NextPage = ({reviews}:any) => {
 
   const heroContent = {
     title: "Hosting",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    description: "Om bezoekers je website te kunnen laten zien, moet deze online staan. Dit gebeurt via een webhosting en een domeinnaam. ",
   };
 
   const informationContent = {
