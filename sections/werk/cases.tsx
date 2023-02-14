@@ -8,7 +8,7 @@ export default function Cases({cases}:any) {
     <Box mt={'-8rem'} width={'70%'} className="container">
     {cases.map((object:any, index:number) => {
     return(
-    <CaseItem content={object} index={index} />
+    <CaseItem key={index} content={object} index={index} />
     )})}
     </Box>
   );

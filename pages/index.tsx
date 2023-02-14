@@ -8,7 +8,6 @@ import ResponsiveAppBar from '../components/responsiveAppBar'
 import { Hero, DigitalArt, HelpCompanyFurther, ImportantCards } from '../sections/home'
 import Footer from '../components/footer'
 
-
 export async function getStaticProps() {
   const reviews = await client.getEntries({
     content_type: "reviews",

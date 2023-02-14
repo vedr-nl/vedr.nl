@@ -40,9 +40,9 @@ const OpMaat: NextPage = ({reviews}:any) => {
   };
   
   const extraInformationContent = {
-    title: "Onze kennis",
-    intro: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla. "  
+    title: "Hoe gaan we te werk",
+    intro: "Het realiseren van een applicatie is een grote opdracht. Vaak duurt het maanden voordat het eindproduct opgeleverd kan worden.",
+    description: "Om jou een beter beeld te geven hoe het traject precies in werking gaat, hebben we hieronder een schema gemaakt. Dit kan altijd iets afwijken met de uiteindelijke manier, aangezien elk project maatwerk is en een andere manier van werken nodig kan hebben."  
   };
 
   const theme = useTheme();

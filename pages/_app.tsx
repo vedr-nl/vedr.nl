@@ -6,6 +6,7 @@ import createEmotionCache from '../utility/createEmotionCache';
 import standardThemeOptions from '../styles/theme/standardThemeOptions';
 
 import '../styles/globals.css';
+
 interface MyAppProps extends AppProps {
   emotionCache?: EmotionCache;
 }

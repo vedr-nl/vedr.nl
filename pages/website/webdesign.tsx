@@ -26,14 +26,16 @@ const WebDesign: NextPage = ({reviews}:any) => {
 
   const heroContent = {
     title: "Webdesign",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    description: "Een sterk design bepaald de kwaliteit van jouw website, laat ons je helpen",
   };
 
   const informationContent = {
     titleLeft: "Wat we doen",
-    descriptionLeft: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionLeft: `Samen met jou bespreken we wat je graag wilt hebben op de website en maken wij hiervoor een design. Hierbij zorgen we voor een design dat aansluit bij jouw huisstijl, maar ook rekening houd met de laatste trends.\n
+    Het is ook erg belangrijk dat je website duidelijk is opgebouwd, zodat bezoekers snel zien wat je aanbied en wat je voor ze kunt betekenen. We werken in meerdere opleverrondes, zodat het design uiteindelijk helemaal naar wens is!
+    `,
     titleRight: "Voor wie",
-    descriptionRight: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    descriptionRight: "Ideaal voor ondernemers die een nieuwe site willen laten bouwen die uniek is en geheel aansluit bij de manier waarop je je bedrijf wilt uiten. We denken graag met je mee om de mooiste resultaten te realiseren.",
   };
   
   return (

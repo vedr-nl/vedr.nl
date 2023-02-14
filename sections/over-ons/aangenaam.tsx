@@ -37,7 +37,7 @@ const Aangenaam = ({ content }: any) => {
               <Typography className="employee-details-title" variant="h4">
                 {object.name}
               </Typography>
-              <Typography>
+              <Typography whiteSpace={'pre-line'}>
                 {object.description}
               </Typography>
             </Box> 

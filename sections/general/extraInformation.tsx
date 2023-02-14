@@ -22,7 +22,7 @@ const ExtraInformation = ({content}:any) => {
                 <Typography variant="h2">{content.title}</Typography>
                 <Box maxWidth={{xs:'100%', md:'80%'}} m={'auto'}>
                     <Typography variant="caption">{content.intro}</Typography>
-                    <Typography  mt={'1rem'}>{content.description}</Typography>
+                    <Typography whiteSpace={'pre-line'} mt={'1rem'}>{content.description}</Typography>
                 </Box>
             </Box>
 

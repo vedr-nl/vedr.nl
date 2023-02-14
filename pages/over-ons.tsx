@@ -13,8 +13,8 @@ const OverOns: NextPage = () => {
     title: "Aangenaam",
     description: "Wij zijn goed in het maken van websites en willen jou daar graag bij helpen. Samen met jou gaan we het avontuur aan om je wensen te realiseren en uit te breiden naar een website die werkt op alle devices, SEO geoptimaliseerd is en snelle laadtijden heeft. Naast het bouwen van websites bieden wij ook de mogelijkheid om deze te hosten.",
     employees: [
-      {name: "Jarno Bakker", description: "Strategisch directeur・jarno@vedr.nl", image: { src: "/JarnoBakker2.jpeg", alt: "Jarno Bakker, strategisch directeur bij Vedr" }},
-      {name: "Joey de Jonge", description: "Creatief directeur・joey@vedr.nl", image: { src: "/JoeyDeJonge.jpeg", alt: "Joey de Jonge, creatief directeur bij Vedr" }}
+      {name: "Jarno Bakker", description: `Strategisch directeur\njarno@vedr.nl`, image: { src: "/JarnoBakker2.jpeg", alt: "Jarno Bakker, strategisch directeur bij Vedr" }},
+      {name: "Joey de Jonge", description: `Creatief directeur\njoey@vedr.nl`, image: { src: "/JoeyDeJonge.jpeg", alt: "Joey de Jonge, creatief directeur bij Vedr" }}
     ]
   };
 
@@ -26,8 +26,8 @@ const OverOns: NextPage = () => {
 
   const aanpakContent = {
     image: { src: "/aanpak.svg", alt: "Aanpak bij Vedr" },
-    intro: "Pas wanneer jij tevreden bent, zit ons werk er op. Nadien ondersteunen we je graag verder.",
-    description: "Wij maken jouw wensen tot werkelijkheid. Jouw idee is ons streven. Samen gaan we aan de slag om al je wensen te realiseren.",
+    intro: "Graag geven we je alvast een kijkje in onze werkwijze, uiteraard leggen we dit nogmaals uit als je interesse hebt in één van onze diensten.",
+    description: "Wij maken jouw wensen tot werkelijkheid. Jouw idee is ons streven. Samen gaan we aan de slag om al je wensen te realiseren. Pas wanneer jij tevreden bent, zit ons werk er op. Nadien ondersteunen we je graag verder.",
     points: [
       { title: "1. Analyseren", description: "We gaan aan de hand van jouw verzoek analyseren wat het beste voor jou zal werken en stellen een offerte op." },
       { title: "2. Gesprek", description: "We laten aan jou weten wat wij hebben gevonden en bespreken of we de geschikte partij zijn voor elkaar." },

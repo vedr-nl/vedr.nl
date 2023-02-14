@@ -17,6 +17,7 @@ import Hero from "../../sections/general/hero"
 import IconNextToText from "../../components/icon-next-to-text"
 import { HelpCompanyFurther } from "../../sections/home"
 import Footer from "../../components/footer"
+import Link from "next/link";
 
 export async function getStaticPaths() {
     const cases = await client.getEntries({
@@ -60,9 +61,9 @@ const renderOptions = {
       // target the contentType of the EMBEDDED_ENTRY to display as you need
       if (node.data.target.sys.contentType.sys.id === "blogPost") {
         return (
-          <a href={`/blog/${node.data.target.fields.slug}`}>            
+          <Link href={`/blog/${node.data.target.fields.slug}`}>            
           {node.data.target.fields.title}
-          </a>
+          </Link>
         );
       }
     },

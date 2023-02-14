@@ -7,12 +7,12 @@ import React from 'react';
 import ResponsiveAppBar from '../../components/responsiveAppBar'
 import Footer from '../../components/footer'
 import Hero from '../../sections/general/hero';
-import Information from '../../sections/general/information';
 import PriceCard from '../../components/priceCard';
 import * as Unicons from '@iconscout/react-unicons';
 import { Box } from '@mui/material';
 import { Expertises } from '../../sections/diensten';
 import { HelpCompanyFurther } from '../../sections/home';
+import ExtraInformation from '../../sections/general/extraInformation';
 
 export async function getStaticProps() {
   const reviews = await client.getEntries({
@@ -36,10 +36,11 @@ const Hosting: NextPage = ({reviews}:any) => {
   };
 
   const informationContent = {
-    titleLeft: "Wat we doen",
-    descriptionLeft: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
-    titleRight: "Voor wie",
-    descriptionRight: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sagittis dui nec dignissim pretium. Etiam sit amet erat non eros molestie fringilla.",
+    title: "Wat we doen",
+    intro: "",
+    description: `Wij bieden verschillende plannen aan, waar je jouw website op kan hosten voor een lage prijs! Zit jouw plan er niet tussen? Twijfel niet en stuur ons een bericht om de mogelijkheden te bekijken.\n
+    Ook bieden wij gratis verhuisservice aan voor als je al een bestaande website hebt die je graag bij ons zou willen hosten.\n
+    Alle prijzen zijn BTW vrijgesteld.`
   };
 
   const priceCardContent = {
@@ -305,11 +306,11 @@ const Hosting: NextPage = ({reviews}:any) => {
 
       <main className={styles.main}>
         <Hero content={heroContent}></Hero>
-        <Information content={informationContent} />
+        <ExtraInformation content={informationContent} />
 
         <Box
         sx={{
-          marginTop: '8rem',
+          marginTop: '0rem',
           mb: '8rem',
           display: 'flex',
           flexDirection: {xs: 'column', md: 'row'},
