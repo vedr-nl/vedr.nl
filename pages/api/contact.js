@@ -57,9 +57,9 @@ export default async (req, res) => {
                         <td style="padding:0 0 36px 0;color:#153643;">
                           <h1 style="font-size:24px;margin:0 0 20px 0;font-family:Arial,sans-serif;">Nieuwe inzending van Vedr</h1>
                           <p style="margin:0 0 12px 0;font-size:16px;line-height:24px;font-family:Arial,sans-serif;"><strong>Naam: </strong> ${name}</p>
-                          <p style="margin:0 0 12px 0;font-size:16px;line-height:24px;font-family:Arial,sans-serif;"><strong>Naam: </strong> ${email}</p>
-                          <p style="margin:0 0 12px 0;font-size:16px;line-height:24px;font-family:Arial,sans-serif;"><strong>Naam: </strong> ${company}</p>
-                          <p style="margin:0 0 12px 0;font-size:16px;line-height:24px;font-family:Arial,sans-serif;"><strong>Naam: </strong> ${message}</p>
+                          <p style="margin:0 0 12px 0;font-size:16px;line-height:24px;font-family:Arial,sans-serif;"><strong>E-mail: </strong> ${email}</p>
+                          <p style="margin:0 0 12px 0;font-size:16px;line-height:24px;font-family:Arial,sans-serif;"><strong>Bedrijf: </strong> ${company}</p>
+                          <p style="margin:0 0 12px 0;font-size:16px;line-height:24px;font-family:Arial,sans-serif;"><strong>Bericht: </strong> ${message}</p>
                         </td>
                       </tr>
                     </table>
