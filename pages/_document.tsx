@@ -16,6 +16,8 @@ export default class MyDocument extends Document {
           />
           <link rel="shortcut icon" href="/favicon.svg" />
           <meta property="og:image" content="/icon-rond.svg"/>
+          <meta property="og:image:secure_url" content="/icon-rond.svg"/>
+          <meta property="og:site_name" content="Vedr"/>
           <TagManger/>
         </Head>
         <body>

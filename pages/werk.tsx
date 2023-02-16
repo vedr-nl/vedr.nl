@@ -43,12 +43,6 @@ const Werk: NextPage = ({cases, reviews}:any) => {
         <meta property="og:description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
         <meta property="og:url" content="https://vedr.nl/werk"/>
         <meta property="og:site_name" content="Vedr"/>
-        <meta property="og:image" content="/icon-rond.svg"/>
-        <meta property="og:image:secure_url" content="/icon-rond.svg"/>
-        <meta property="og:image:width" content="500"/>
-        <meta property="og:image:height" content="500"/>
-        <meta property="og:image:alt" content="Logo Vedr Rond"/>
-        <meta property="og:image:type" content="vector"/>
         <link rel="canonical" href="https://vedr.nl/werk"></link>
         <link rel="icon" href="/icon-rond.svg" />
         </Head>
