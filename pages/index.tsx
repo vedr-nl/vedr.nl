@@ -77,7 +77,6 @@ const Home: NextPage = ({reviews, cases}:any) => {
         <meta property="og:image:width" content="500"/>
         <meta property="og:image:height" content="500"/>
         <meta property="og:image:alt" content="Logo Vedr Rond"/>
-        <meta property="og:image:type" content="vector"/>
         <link rel="canonical" href="https://vedr.nl/"></link>
         <link rel="icon" href="/icon-rond.svg" />
         </Head>
