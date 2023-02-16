@@ -15,6 +15,7 @@ export default class MyDocument extends Document {
             href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap"
           />
           <link rel="shortcut icon" href="/favicon.svg" />
+          <meta property="og:image" content="/icon-rond.svg"/>
           <TagManger/>
         </Head>
         <body>
