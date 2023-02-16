@@ -2,7 +2,7 @@ import nodemailer from "nodemailer";
 
 export default async (req, res) => {
   const { name, email, company, message } = req.body;
-  const logo_url = "https://vedr.nl/wp-content/uploads/2023/01/logo_wit.png"
+  const logo_url = "https://vedr.nl/logo-wit.svg"
 
   const transporter = nodemailer.createTransport({
     host: "mail.axc.nl",
