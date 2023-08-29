@@ -3,7 +3,7 @@ import Document, { Html, Head, Main, NextScript } from 'next/document';
 import createEmotionServer from '@emotion/server/create-instance';
 
 import createEmotionCache from '../utility/createEmotionCache';
-import TagManger from '../components/tagManager';
+
 
 export default class MyDocument extends Document {
   render() {
@@ -18,7 +18,18 @@ export default class MyDocument extends Document {
           <meta property="og:image" content="/icon-square.png"/>
           <meta property="og:image:secure_url" content="/icon-square.png"/>
           <meta property="og:site_name" content="Vedr"/>
-          <TagManger/>
+
+          {/* Include the Google Tag Manager scripts */}
+          <script
+            dangerouslySetInnerHTML={{
+              __html: `
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', 'G-ZNXPV42HS6');
+              `,
+            }}
+          />
         </Head>
         <body>
           <noscript dangerouslySetInnerHTML={{ __html: `<iframe src="https://www.googletagmanager.com/ns.html?id=${process.env.GOOGLE_TAG_TOKEN}"
