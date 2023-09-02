@@ -3,6 +3,7 @@ import Document, { Html, Head, Main, NextScript } from 'next/document';
 import createEmotionServer from '@emotion/server/create-instance';
 
 import createEmotionCache from '../utility/createEmotionCache';
+import Script from 'next/script';
 
 
 export default class MyDocument extends Document {
@@ -19,23 +20,17 @@ export default class MyDocument extends Document {
           <meta property="og:image:secure_url" content="/icon-square.png"/>
           <meta property="og:site_name" content="Vedr"/>
 
-          {/* Include the Google Tag Manager scripts */}
-          <script
-            dangerouslySetInnerHTML={{
-              __html: `
-                window.dataLayer = window.dataLayer || [];
-                function gtag(){dataLayer.push(arguments);}
-                gtag('js', new Date());
-                gtag('config', 'G-ZNXPV42HS6');
-              `,
-            }}
-          />
+          <Script strategy="afterInteractive" dangerouslySetInnerHTML={{ __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','${process.env.GOOGLE_TAG_TOKEN}');`}}>
+          </Script>
+
         </Head>
         <body>
           <noscript dangerouslySetInnerHTML={{ __html: `<iframe src="https://www.googletagmanager.com/ns.html?id=${process.env.GOOGLE_TAG_TOKEN}"
-              height="0" width="0" style="display:none;visibility:hidden"></iframe>`,
-            }}
-          />
+          height="0" width="0" style="display:none;visibility:hidden"></iframe>`}}></noscript>
           <Main />
           <NextScript />
         </body>
