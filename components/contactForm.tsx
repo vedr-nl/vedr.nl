@@ -34,6 +34,8 @@ export default function ContactForm() {
           }).then((res) => {
             if (res.status === 200) {
                 router.push('/succes')
+            } else {
+                alert("Er ging iets mis.. Probeer opnieuw of contacteer ons op info@vedr.nl")
             }
           })
     }

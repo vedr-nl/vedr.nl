@@ -5,7 +5,7 @@ export default async (req, res) => {
   const logo_url = "https://vedr.nl/logo-wit.svg"
 
   const transporter = nodemailer.createTransport({
-    host: "mail.axc.nl",
+    host: "h19.mijn.host",
     port: 465,
     secure: true,
     auth: {
