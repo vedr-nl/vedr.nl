@@ -6,6 +6,7 @@ import Footer from '../components/footer'
 import React from 'react';
 import { Button, Typography } from '@mui/material'
 import * as Unicons from '@iconscout/react-unicons';
+import Link from 'next/link'
 
 const Succes: NextPage = () => {
 
@@ -33,7 +34,7 @@ const Succes: NextPage = () => {
         <Unicons.UilCheckCircle width="125px" height="125px" style={{ color: "#FF6565" }} />
         <Typography variant='h1'>Succes!</Typography>
         <br/>
-        <Button variant='dark'>Keer terug naar home</Button>
+        <Link href="/"><Button variant='dark'>Keer terug naar home</Button></Link>
 
         </main>
 
