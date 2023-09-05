@@ -59,7 +59,7 @@ const renderOptions = {
   renderNode: {
     [INLINES.EMBEDDED_ENTRY]: (node:any, children:any) => {
       // target the contentType of the EMBEDDED_ENTRY to display as you need
-      if (node.data.target.sys.contentType.sys.id === "blogPost") {
+      if (node.data.target.sys.contentType.sys.id === "blogs") {
         return (
           <Link href={`/blog/${node.data.target.fields.slug}`}>            
           {node.data.target.fields.title}
@@ -108,7 +108,7 @@ const renderOptions = {
 const Blog: NextPage = ({blogs, reviews}:any) => {  
 
     const { title, category, author, blogDescription, image, introShort, slug, } = blogs.fields
-
+    console.log(blogs)
     const heroContent = {
       title: title,
       description: introShort,
@@ -142,7 +142,6 @@ const Blog: NextPage = ({blogs, reviews}:any) => {
   
         <main className={styles.main}>
           <Hero content={heroContent} />
-          <IconNextToText content={infoContent} />
           <Box className="case-category-box" bgcolor={'#fafafa'} fontWeight={600}>
             <Typography>{category}</Typography>
           </Box>

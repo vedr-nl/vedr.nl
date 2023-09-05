@@ -9,10 +9,11 @@ const BlogItem = ({content, index}:any) => {
     const theme = useTheme();
     const greaterThanMed = useMediaQuery(theme.breakpoints.up("md"));
     let isEven = index % 2 == 0
+
     return (
         <>
         {greaterThanMed ? 
-            <Link href={'blog/' + content.fields.slug}>
+            <Link href={`blog/${content.fields.slug}`}>
 
             <Box className="text-parent-box" display={'flex!important'} mt={'8rem'} gap={12} key={index} flexDirection={isEven ? {flexDirection:'row'} : {flexDirection:'row-reverse'}}>
             <Box width={'40%'}>
@@ -35,7 +36,7 @@ const BlogItem = ({content, index}:any) => {
         </Box>
         </Link>:  
         
-        <Link href={'blog/' + content.fields.slug}>
+        <Link href={`blog/${content.fields.slug}`}>
         <Box className="text-parent-box" display={'inline-block!important'} mt={'8rem'} gap={12} key={index} flexDirection={'column'}>
             
             <Box>

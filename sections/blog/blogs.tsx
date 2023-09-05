@@ -4,6 +4,7 @@ import BlogItem from "../../components/blogItem";
 
 
 export default function Blogs({blogs}:any) {
+  console.log(blogs)
   return (
     <Box mt={'-8rem'} width={'70%'} className="container">
     {blogs.map((object:any, index:number) => {
