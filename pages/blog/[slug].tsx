@@ -1,191 +1,183 @@
-import { NextPage } from "next"
-import Head from "next/head"
-import React from 'react';
+import { NextPage } from "next";
+import Head from "next/head";
+import React from "react";
 
-import colors from "../../styles/theme/colors"
-import fontColors from "../../styles/theme/fontColor"
-import styles from '../../styles/Home.module.css'
-import { Box, Typography } from "@mui/material"
+import colors from "../../styles/theme/colors";
+import fontColors from "../../styles/theme/fontColor";
+import styles from "../../styles/Home.module.css";
+import { Box, Typography } from "@mui/material";
 
-import { client } from "../../utility/useContentful"
-import { documentToReactComponents } from '@contentful/rich-text-react-renderer'
+import { client } from "../../utility/useContentful";
+import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
 import { BLOCKS, INLINES } from "@contentful/rich-text-types";
-import * as Unicons from '@iconscout/react-unicons';
-
-import ResponsiveAppBar from "../../components/responsiveAppBar"
-import Hero from "../../sections/general/hero"
-import IconNextToText from "../../components/icon-next-to-text"
-import { HelpCompanyFurther } from "../../sections/home"
-import Footer from "../../components/footer"
+import * as Unicons from "@iconscout/react-unicons";
+import ResponsiveAppBar from "../../components/responsiveAppBar";
+import Hero from "../../sections/general/hero";
+import IconNextToText from "../../components/icon-next-to-text";
+import { HelpCompanyFurther } from "../../sections/home";
+import Footer from "../../components/footer";
 import Link from "next/link";
 
 export async function getStaticPaths() {
-    const blogs = await client.getEntries({
-        content_type: "blogs",
-      });
+	const blogs = await client.getEntries({
+		content_type: "blogs",
+	});
 
-    const paths = blogs.items.map((item:any) => {
-      return {
-        params: {
-          slug: item.fields.slug 
-        }
-      }
-    })
+	const paths = blogs.items.map((item: any) => {
+		return {
+			params: {
+				slug: item.fields.slug,
+			},
+		};
+	});
 
-    return {
-        paths,
-        fallback: false
-    }
+	return {
+		paths,
+		fallback: false,
+	};
 }
 
-export async function getStaticProps({ params }:any) {
-    const { items } = await client.getEntries({
-        content_type: "blogs",
-        'fields.slug': params.slug
-      });
-    const reviews = await client.getEntries({
-      content_type: "reviews",
-    });
+export async function getStaticProps({ params }: any) {
+	const { items } = await client.getEntries({
+		content_type: "blogs",
+		"fields.slug": params.slug,
+	});
+	const reviews = await client.getEntries({
+		content_type: "reviews",
+	});
 
-      return {
-        props: { 
-          blogs: items[0],
-          reviews: reviews.items,
-        }
-      }
+	return {
+		props: {
+			blogs: items[0],
+			reviews: reviews.items,
+		},
+	};
 }
 
 const renderOptions = {
-  renderNode: {
-    [INLINES.EMBEDDED_ENTRY]: (node:any, children:any) => {
-      // target the contentType of the EMBEDDED_ENTRY to display as you need
-      if (node.data.target.sys.contentType.sys.id === "blogs") {
-        return (
-          <Link href={`/blog/${node.data.target.fields.slug}`}>            
-          {node.data.target.fields.title}
-          </Link>
-        );
-      }
-    },
-    [BLOCKS.EMBEDDED_ENTRY]: (node:any, children:any) => {
-      // target the contentType of the EMBEDDED_ENTRY to display as you need
-      if (node.data.target.sys.contentType.sys.id === "codeBlock") {
-        return (
-          <pre>
-            <code>{node.data.target.fields.code}</code>
-          </pre>
-        );
-      }
+	renderNode: {
+		[INLINES.EMBEDDED_ENTRY]: (node: any, children: any) => {
+			// target the contentType of the EMBEDDED_ENTRY to display as you need
+			if (node.data.target.sys.contentType.sys.id === "blogs") {
+				return <Link href={`/blog/${node.data.target.fields.slug}`}>{node.data.target.fields.title}</Link>;
+			}
+		},
+		[BLOCKS.EMBEDDED_ENTRY]: (node: any, children: any) => {
+			// target the contentType of the EMBEDDED_ENTRY to display as you need
+			if (node.data.target.sys.contentType.sys.id === "codeBlock") {
+				return (
+					<pre>
+						<code>{node.data.target.fields.code}</code>
+					</pre>
+				);
+			}
 
-      if (node.data.target.sys.contentType.sys.id === "videoEmbed") {
-        return (
-          <iframe
-            src={node.data.target.fields.embedUrl}
-            height="100%"
-            width="100%"
-            frameBorder="0"
-            scrolling="no"
-            title={node.data.target.fields.title}
-            allowFullScreen={true}
-          />
-        );
-      }
-    },
+			if (node.data.target.sys.contentType.sys.id === "videoEmbed") {
+				return (
+					<iframe
+						src={node.data.target.fields.embedUrl}
+						height="100%"
+						width="100%"
+						frameBorder="0"
+						scrolling="no"
+						title={node.data.target.fields.title}
+						allowFullScreen={true}
+					/>
+				);
+			}
+		},
 
-    [BLOCKS.EMBEDDED_ASSET]: (node:any, children:any) => {
-      // render the EMBEDDED_ASSET as you need
-      return (
-        <img
-          src={`https://${node.data.target.fields.file.url}`}
-          className="case-image-incase"
-          alt={node.data.target.fields.description}
-        />
-      );
-    },
-  },
+		[BLOCKS.EMBEDDED_ASSET]: (node: any, children: any) => {
+			// render the EMBEDDED_ASSET as you need
+			return (
+				<img
+					src={`https://${node.data.target.fields.file.url}`}
+					className="case-image-incase"
+					alt={node.data.target.fields.description}
+				/>
+			);
+		},
+	},
 };
 
-const Blog: NextPage = ({blogs, reviews}:any) => {  
+const Blog: NextPage = ({ blogs, reviews }: any) => {
+	const { title, category, author, blogDescription, image, introShort, slug } = blogs.fields;
+	console.log(blogs);
+	const heroContent = {
+		title: title,
+		description: introShort,
+	};
 
-    const { title, category, author, blogDescription, image, introShort, slug, } = blogs.fields
-    console.log(blogs)
-    const heroContent = {
-      title: title,
-      description: introShort,
-    }
+	const infoContent = {
+		leftIcon: <Unicons.UilUserCircle width={"50px"} height={"50px"} />,
+		leftText: author,
+		leftUrlKind: "null",
+		rigthIcon: <Unicons.UilGlobe width={"50px"} height={"50px"} />,
+	};
 
-    const infoContent = {
-      leftIcon: <Unicons.UilUserCircle width={'50px'} height={'50px'} />,
-      leftText: author,
-      leftUrlKind: 'null',
-      rigthIcon: <Unicons.UilGlobe width={'50px'} height={'50px'} />,
-    }
+	let url = "https://vedr.nl/blog/" + slug;
+	let ogTitle = title + " | Vedr - Internetbureau in Zeeland";
+	return (
+		<div className={styles.container}>
+			<Head>
+				<title>{title} | Vedr - Internetbureau in Zeeland</title>
+				<meta
+					name="description"
+					content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"
+				/>
+				<meta
+					name="robots"
+					content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+				/>
+				<meta property="og:locale" content="nl_NL" />
+				<meta property="og:type" content="website" />
+				<meta property="og:title" content={ogTitle} />
+				<meta
+					property="og:description"
+					content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"
+				/>
+				<meta property="og:url" content={url} />
+				<meta property="og:site_name" content="Vedr" />
+				<link rel="canonical" href={url}></link>
+				<link rel="icon" href="/icon-rond.svg" />
+			</Head>
+			<ResponsiveAppBar />
 
-    let url = "https://vedr.nl/blog/" + slug
-    let ogTitle = title + " | Vedr - Internetbureau in Zeeland"
-    return (
-      <div className={styles.container}>
-      <Head>
-        <title>{title} | Vedr - Internetbureau in Zeeland</title>
-        <meta name="description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
-        <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
-        <meta property="og:locale" content="nl_NL"/>
-        <meta property="og:type" content="website"/>
-        <meta property="og:title" content={ogTitle}/>
-        <meta property="og:description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
-        <meta property="og:url" content={url}/>
-        <meta property="og:site_name" content="Vedr"/>
-        <link rel="canonical" href={url}></link>
-        <link rel="icon" href="/icon-rond.svg" />
-        </Head>
-      <ResponsiveAppBar/>
-  
-        <main className={styles.main}>
-          <Hero content={heroContent} />
-          <Box className="case-category-box" bgcolor={'#fafafa'} fontWeight={600}>
-            <Typography>{category}</Typography>
-          </Box>
+			<main className={styles.main}>
+				<Hero content={heroContent} />
+				<Box
+					className="case-category-box"
+					bgcolor={"#fafafa"}
+					fontWeight={600}
+					display="flex"
+					alignItems="center">
+					<Unicons.UilUserCircle width={"50px"} height={"50px"} />
+					<Typography>{author}</Typography>
+					<div style={{ marginLeft: "10px" }}></div> {/* Add space between User and Category */}
+					<Unicons.UilNewspaper width={"50px"} height={"50px"} />
+					<Typography>{category}</Typography>
+				</Box>
 
-          <Box 
-          className="background-box" 
-          sx={{ 
-              background: colors.primary['500'],
-              pl: {xs: '20px', sm: '120px'},
-              pr: {xs: '20px', sm: '120px'},
-              mt: '12rem',
-              }}>
-          <Box sx={{ display: 'flex' }}>
-              <Box 
-              className="image-box-no-specified-height"
-              sx={{ 
-                  margin: 'auto', 
-                  mt: '-5rem', 
-              }}>
-                  <img src={image.fields.file.url} alt={image.fields.title} className="case-image" />
-              </Box>
-            </Box>
-          </Box>
+				<Box
+					className="container"
+					sx={{
+						mt: "2rem",
+						pl: { xs: "20px", sm: "120px" },
+						pr: { xs: "20px", sm: "120px" },
+						width: { xs: "100%", md: "80%", lg: "60%" },
+						textAlign: "left",
+					}}>
+					{documentToReactComponents(blogDescription, renderOptions)}
+				</Box>
 
-          <Box className="container" sx={{
-            mt: '2rem',
-            pl: {xs: '20px', sm: '120px'},
-            pr: {xs: '20px', sm: '120px'},
-            width: {xs: '100%', md: '80%', lg:'60%'},
-            textAlign: 'center'
-          }}>
-            {documentToReactComponents(blogDescription, renderOptions)}
-          </Box>
+				<HelpCompanyFurther content={reviews} />
+			</main>
 
-          <HelpCompanyFurther content={reviews} />
+			<footer>
+				<Footer />
+			</footer>
+		</div>
+	);
+};
 
-        </main>
-
-        <footer>
-        <Footer/>
-      </footer>
-  
-      </div>
-    )
-  }
-  
-  export default Blog
+export default Blog;
