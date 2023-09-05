@@ -18,7 +18,7 @@ import { useRouter } from 'next/router';
 import { useState } from 'react';
 
 const drawerWidth = 240;
-const navItems = [{label:'over ons', link:'/over-ons'}, {label:'diensten', link:'/diensten'}, {label:'werk', link:'/werk'}, {label:'contact', link:'/contact'}];
+const navItems = [{label:'over ons', link:'/over-ons'}, {label:'diensten', link:'/diensten'}, {label:'werk', link:'/werk'}, {label:'blog', link:'/blog'}, {label:'contact', link:'/contact'}];
 
 export default function ResponsiveAppBar() {
   const [mobileOpen, setMobileOpen] = useState(false);
