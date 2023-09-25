@@ -7,7 +7,7 @@ This is a [Next.js](https://nextjs.org/), [MUI v5](https://mui.com/) and [Typesc
 3. Run this command in the project directory to install dependencies:
 
 ```bash
-npm i
+npm install
 # or
 yarn
 ```
