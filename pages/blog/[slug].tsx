@@ -151,7 +151,7 @@ const Blog: NextPage = ({ blogs, reviews }: any) => {
 				<Box className="title-box-blog">
 					<Typography variant="h1">{heroContent.title}</Typography>
 
-					<Typography>{heroContent.date} | Door {heroContent.author}</Typography>
+					<Typography>{heroContent.date} | Door 	{heroContent.author}</Typography>
 				</Box>
 					<img
 						src={`https://${image.fields.file.url}`}
