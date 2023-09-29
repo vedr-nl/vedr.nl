@@ -6,6 +6,7 @@ import colors from "../../styles/theme/colors";
 import fontColors from "../../styles/theme/fontColor";
 import styles from "../../styles/Home.module.css";
 import { Box, Typography } from "@mui/material";
+import moment from 'moment'
 
 import { client } from "../../utility/useContentful";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
@@ -101,12 +102,15 @@ const renderOptions = {
 };
 
 const Blog: NextPage = ({ blogs, reviews }: any) => {
-	const { title, category, author, blogDescription, image, introShort, slug } = blogs.fields;
-	console.log(blogs);
+	const { title, publishDate, category, author, blogDescription, image, introShort, slug } = blogs.fields;
+
 	const heroContent = {
 		title: title,
 		description: introShort,
+		date: moment(publishDate).format('DD.MM.YYYY'),
+		author: author
 	};
+	console.log(image)
 
 	const infoContent = {
 		leftIcon: <Unicons.UilUserCircle width={"50px"} height={"50px"} />,
@@ -144,24 +148,23 @@ const Blog: NextPage = ({ blogs, reviews }: any) => {
 			<ResponsiveAppBar />
 
 			<main className={styles.main}>
-				<Hero content={heroContent} />
-				<Box
-					className="case-category-box"
-					bgcolor={"#fafafa"}
-					fontWeight={600}
-					display="flex"
-					alignItems="center">
-					<Unicons.UilUserCircle width={"50px"} height={"50px"} />
-					<Typography>{author}</Typography>
-					<div style={{ marginLeft: "10px" }}></div> {/* Add space between User and Category */}
-					<Unicons.UilNewspaper width={"50px"} height={"50px"} />
-					<Typography>{category}</Typography>
-				</Box>
+				<Box className="title-box-blog">
+					<Typography variant="h1">{heroContent.title}</Typography>
 
+					<Typography>{heroContent.date} | Door {heroContent.author}</Typography>
+				</Box>
+					<img
+						src={`https://${image.fields.file.url}`}
+						className="case-image-incase"
+						alt={image.fields.description}
+					/>
+				<Box>
+
+				</Box>
+				
 				<Box
 					className="container"
 					sx={{
-						mt: "2rem",
 						pl: { xs: "20px", sm: "120px" },
 						pr: { xs: "20px", sm: "120px" },
 						width: { xs: "100%", md: "80%", lg: "60%" },

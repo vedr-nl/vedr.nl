@@ -98,6 +98,15 @@ th>p {
   margin-top: 20vh;
   min-height: 50vh;
   text-align: center;
+  width: 80%;
+}
+
+.title-box-blog {
+  margin: auto;
+  margin-top: 20vh;
+  min-height: 20vh;
+  text-align: center;
+  width: 80%;
 }
 
 .title-home-box {
