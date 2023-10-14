@@ -31,6 +31,7 @@ const Aangenaam = ({ content }: any) => {
         sx={{
           backgroundImage: `url(${object.image.src})`,
           maxWidth: {xs: '100%', lg: '300px'},
+          height: {xs: '400px', sm: '600px', md: '800px', lg: '400px'}
         }}>
           <Zoom in={cardIsShown.status == true && cardIsShown.element == index} unmountOnExit>
             <Box className="employee-details-box">
