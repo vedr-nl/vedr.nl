@@ -13,6 +13,7 @@ export default function Blogs({blogs}:any) {
       <motion.div
         initial={{ y: 50 }}
         whileInView={{ y: 0 }}
+        viewport={{ once: true }}
         transition={{
           duration: 0.5,
         }}

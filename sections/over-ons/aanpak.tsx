@@ -65,6 +65,7 @@ const Aanpak = ({ content }: any) => {
       <motion.div
         initial={{ y: 100 }}
         whileInView={{ y: 0 }}
+        viewport={{ once: true }}
         transition={{
           type: "spring",
           stiffness: 100,
