@@ -63,34 +63,46 @@ const Home: NextPage = ({reviews, cases}:any) => {
   return (
     <div className={styles.container}>
       <Head>
-        <title>Internetbureau in Zeeland | Voor websites en applicaties - Vedr</title>
-        <meta name="description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
-        <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
-        <meta property="og:locale" content="nl_NL"/>
-        <meta property="og:type" content="website"/>
-        <meta property="og:title" content="Internetbureau in Zeeland | Voor websites en applicaties - Vedr"/>
-        <meta property="og:description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
-        <meta property="og:url" content="https://vedr.nl/"/>
+        <title>
+          Internetbureau in Zeeland | Voor websites en applicaties - Vedr
+        </title>
+        <meta
+          name="description"
+          content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"
+        />
+        <meta
+          name="robots"
+          content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+        />
+        <meta property="og:locale" content="nl_NL" />
+        <meta property="og:type" content="website" />
+        <meta
+          property="og:title"
+          content="Internetbureau in Zeeland | Voor websites en applicaties - Vedr"
+        />
+        <meta
+          property="og:description"
+          content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"
+        />
+        <meta property="og:url" content="https://vedr.nl/" />
         <link rel="canonical" href="https://vedr.nl/"></link>
         <link rel="icon" href="/icon-rond.svg" />
-        </Head>
-      <ResponsiveAppBar/>
+      </Head>
 
       <main className={styles.main}>
-      
-      <Hero content={heroContent} />
-      <DigitalArt content={digitalArtContent} cases={cases} />
-      <ImportantCards content={importantCardsContent} />
-      <HelpCompanyFurther content={reviews} />
-      
+        <ResponsiveAppBar />
+
+        <Hero content={heroContent} />
+        <DigitalArt content={digitalArtContent} cases={cases} />
+        <ImportantCards content={importantCardsContent} />
+        <HelpCompanyFurther content={reviews} />
       </main>
 
       <footer>
-        <Footer/>
+        <Footer />
       </footer>
-
     </div>
-  )
+  );
 }
 
 export default Home
