@@ -40,7 +40,7 @@ const Hosting: NextPage = ({reviews}:any) => {
     intro: "",
     description: `Wij bieden verschillende plannen aan, waar je jouw website op kan hosten voor een lage prijs! Zit jouw plan er niet tussen? Twijfel niet en stuur ons een bericht om de mogelijkheden te bekijken.\n
     Ook bieden wij gratis verhuisservice aan voor als je al een bestaande website hebt die je graag bij ons zou willen hosten.\n
-    Alle prijzen zijn BTW vrijgesteld.`
+    Alle prijzen zijn exclusief BTW.`
   };
 
   const priceCardContent = {
