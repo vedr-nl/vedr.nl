@@ -174,7 +174,7 @@ const Werk: NextPage = ({cases, reviews}:any) => {
             pl: {xs: '20px', sm: '120px'},
             pr: {xs: '20px', sm: '120px'},
             width: {xs: '100%', md: '80%', lg:'60%'},
-            textAlign: 'center'
+            textAlign: 'left'
           }}>
             {documentToReactComponents(caseDescription, renderOptions)}
           </Box>
