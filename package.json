@@ -22,15 +22,15 @@
     "next": "^15.3.4",
     "next-env": "^1.1.1",
     "nodemailer": "^7.0.4",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
     "react-swipeable-views-react-18-fix": "^0.14.1",
     "taos": "^1.0.5",
     "usehooks-ts": "latest"
   },
   "devDependencies": {
     "@types/node": "^24.0.10",
-    "@types/react": "^19.1.8",
+    "@types/react": "^18",
     "eslint": "^9.30.1",
     "eslint-config-next": "^15.3.4",
     "typescript": "^5.8.3"
