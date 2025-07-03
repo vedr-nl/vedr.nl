@@ -50,44 +50,80 @@ const OpMaat: NextPage = ({reviews}:any) => {
     <div className={styles.container}>
       <Head>
         <title>Website op maat | Vedr - Internetbureau in Zeeland</title>
-        <meta name="description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
-        <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
-        <meta property="og:locale" content="nl_NL"/>
-        <meta property="og:type" content="website"/>
-        <meta property="og:title" content="Website op maat | Vedr - Internetbureau in Zeeland"/>
-        <meta property="og:description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
-        <meta property="og:url" content="https://vedr.nl/website/op-maat"/>
-        <meta property="og:site_name" content="Vedr"/>
+        <meta
+          name="description"
+          content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"
+        />
+        <meta
+          name="robots"
+          content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+        />
+        <meta property="og:locale" content="nl_NL" />
+        <meta property="og:type" content="website" />
+        <meta
+          property="og:title"
+          content="Website op maat | Vedr - Internetbureau in Zeeland"
+        />
+        <meta
+          property="og:description"
+          content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"
+        />
+        <meta property="og:url" content="https://vedr.nl/website/op-maat" />
+        <meta property="og:site_name" content="Vedr" />
         <link rel="canonical" href="https://vedr.nl/website/op-maat"></link>
         <link rel="icon" href="/icon-rond.svg" />
-        </Head>
-      <ResponsiveAppBar/>
+      </Head>
+      <ResponsiveAppBar />
 
       <main className={styles.main}>
         <Hero content={heroContent}></Hero>
         <Information content={informationContent} />
 
-        <Box className="container" sx={{margin:'auto', mt:'8rem', pl: { xs: '20px', sm: '120px' }, pr: { xs: '20px', sm: '120px' },}}>
-          <Typography variant='h2'>De voordelen</Typography>
-          <Grid container spacing={6}>
-          {benefitsContent.benefits.map((item:any) => (
-            <Grid item xs={12} md={6}>
-              <Typography variant='h3'>{item.title}</Typography>
-              <Typography whiteSpace={'pre-line'}>{item.description}</Typography>
-            </Grid>
-          ))}
-          </Grid>
-        </Box>
+        <Box
+          className="container"
+          sx={{
+            margin: "auto",
+            mt: "8rem",
+            pl: { xs: "20px", sm: "120px" },
+            pr: { xs: "20px", sm: "120px" },
+          }}
+        >
+          <Typography variant="h2">De voordelen</Typography>
 
+          <Box
+            sx={{
+              display: "flex",
+              flexDirection: { xs: "column", md: "row" },
+              flexWrap: "wrap",
+              gap: 6, // spacing between items
+              mt: 4,
+            }}
+          >
+            {benefitsContent.benefits.map((item: any, index: number) => (
+              <Box
+                key={index}
+                sx={{
+                  flex: { md: "0 0 50%" }, // 2 columns on md+
+                  mb: { xs: 4, md: 0 },
+                }}
+              >
+                <Typography variant="h3">{item.title}</Typography>
+                <Typography whiteSpace="pre-line">
+                  {item.description}
+                </Typography>
+              </Box>
+            ))}
+          </Box>
+        </Box>
 
         <HelpCompanyFurther content={reviews} />
       </main>
 
       <footer>
-        <Footer/>
+        <Footer />
       </footer>
     </div>
-  )
+  );
 }
 
 export default OpMaat

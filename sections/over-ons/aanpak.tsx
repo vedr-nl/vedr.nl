@@ -51,7 +51,7 @@ const Aanpak = ({ content }: any) => {
           }}
           color={{ color: fontColor.secondary }}
         >
-          <Typography variant="h2" color={{ color: fontColor.secondary }}>
+          <Typography variant="h2" sx={{ color: fontColor.secondary }}>
             Onze <span style={{ color: fontColor.accent }}>aanpak</span>
           </Typography>
 
