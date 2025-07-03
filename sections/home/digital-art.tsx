@@ -2,11 +2,11 @@ import { Box, Button, List, ListItem, ListItemButton, ListItemText, Typography, 
 import Image from 'next/image'
 import colors from "../../styles/theme/colors";
 import fontColor from "../../styles/theme/fontColor";
-import * as Unicons from '@iconscout/react-unicons';
 import Link from "next/link";
 import Carousel from "./carousel";
 import React from "react";
 import { motion } from "framer-motion";
+import { ChevronRight } from "lucide-react";
 
 const DigitalArt = ({ content, cases }: any) => {
   const theme = useTheme();
@@ -87,11 +87,7 @@ const DigitalArt = ({ content, cases }: any) => {
                 {content.expertises.map((item: any) => (
                   <Link key={item.label} href={item.link} passHref>
                     <ListItem className="list-item" key={item.label}>
-                      <Unicons.UilAngleRightB
-                        width="30px"
-                        height="30px"
-                        style={{ color: "#FF6565" }}
-                      />
+                      <ChevronRight size={30} style={{ color: "#FF6565" }} />
                       <ListItemButton sx={{ color: colors.white }}>
                         <ListItemText primary={item.label} />
                       </ListItemButton>

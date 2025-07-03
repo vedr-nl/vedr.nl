@@ -7,12 +7,26 @@ import React from 'react';
 import ResponsiveAppBar from '../../components/responsiveAppBar'
 import Footer from '../../components/footer'
 import Hero from '../../sections/general/hero';
-import PriceCard from '../../components/priceCard';
-import * as Unicons from '@iconscout/react-unicons';
-import { Box } from '@mui/material';
-import { Expertises } from '../../sections/diensten';
-import { HelpCompanyFurther } from '../../sections/home';
-import ExtraInformation from '../../sections/general/extraInformation';
+import PriceCard from "../../components/priceCard";
+import { Box, Color } from "@mui/material";
+import { Expertises } from "../../sections/diensten";
+import { HelpCompanyFurther } from "../../sections/home";
+import ExtraInformation from "../../sections/general/extraInformation";
+import {
+  CloudCheck,
+  Globe,
+  Mail,
+  MessageCircleQuestionMark,
+  Truck,
+  Lock,
+  Mails,
+  ArrowDownUp,
+  FolderPlus,
+  Database,
+  SquareMousePointer,
+  GlobeLock,
+} from "lucide-react";
+import { Property } from "csstype";
 
 export async function getStaticProps() {
   const reviews = await client.getEntries({
@@ -26,13 +40,14 @@ export async function getStaticProps() {
   };
 }
 
-const Hosting: NextPage = ({reviews}:any) => {  
-  const iconSize = '30px';
-  const iconColor = '#FF6565';
+const Hosting: NextPage = ({ reviews }: any) => {
+  const iconSize = "30px";
+  const iconColor: Property.Color = "#FF6565" as Property.Color;
 
   const heroContent = {
     title: "Hosting",
-    description: "Om bezoekers je website te kunnen laten zien, moet deze online staan. Dit gebeurt via een webhosting en een domeinnaam. ",
+    description:
+      "Om bezoekers je website te kunnen laten zien, moet deze online staan. Dit gebeurt via een webhosting en een domeinnaam. ",
   };
 
   const informationContent = {
@@ -40,65 +55,76 @@ const Hosting: NextPage = ({reviews}:any) => {
     intro: "",
     description: `Wij bieden verschillende plannen aan, waar je jouw website op kan hosten voor een lage prijs! Zit jouw plan er niet tussen? Twijfel niet en stuur ons een bericht om de mogelijkheden te bekijken.\n
     Ook bieden wij gratis verhuisservice aan voor als je al een bestaande website hebt die je graag bij ons zou willen hosten.\n
-    Alle prijzen zijn exclusief BTW.`
+    Alle prijzen zijn exclusief BTW.`,
   };
 
   const priceCardContent = {
-    cards : [
+    cards: [
       {
         title: "Vedr Starter",
-        description: "Ideaal voor kleinschalige websites (Ook voor WordPress blogs)",
+        description:
+          "Ideaal voor kleinschalige websites (Ook voor WordPress blogs)",
         price: "4,99",
         primarySpecifications: [
           {
-            icon: <Unicons.UilCloudCheck width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "2GB SSD Opslag"
+            icon: <CloudCheck size={iconSize} style={{ color: iconColor }} />,
+            name: "2GB SSD Opslag",
           },
           {
-            icon: <Unicons.UilGlobe width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Plaats voor 1 domein"
+            icon: <Globe size={iconSize} style={{ color: iconColor }} />,
+            name: "Plaats voor 1 domein",
           },
           {
-            icon: <Unicons.UilEnvelope width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Inclusief zakelijke e-mail"
+            icon: <Mail size={iconSize} style={{ color: iconColor }} />,
+            name: "Inclusief zakelijke e-mail",
           },
           {
-            icon: <Unicons.UilCommentAltQuestion width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Actieve support"
+            icon: (
+              <MessageCircleQuestionMark
+                size={iconSize}
+                style={{ color: iconColor }}
+              />
+            ),
+            name: "Actieve support",
           },
           {
-            icon: <Unicons.UilTruck width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Gratis verhuisservice"
+            icon: <Truck size={iconSize} style={{ color: iconColor }} />,
+            name: "Gratis verhuisservice",
           },
           {
-            icon: <Unicons.UilLock width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Inclusief SSL"
+            icon: <Lock size={iconSize} style={{ color: iconColor }} />,
+            name: "Inclusief SSL",
           },
         ],
         secondarySpecifications: [
           {
-            icon: <Unicons.UilEnvelopes width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "10 e-mailadressen"
+            icon: <Mails size={iconSize} style={{ color: iconColor }} />,
+            name: "10 e-mailadressen",
           },
           {
-            icon: <Unicons.UilExchangeAlt width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "25GB dataverkeer"
+            icon: <ArrowDownUp size={iconSize} style={{ color: iconColor }} />,
+            name: "25GB dataverkeer",
           },
           {
-            icon: <Unicons.UilFolderPlus width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "10 subdomeinen"
+            icon: <FolderPlus size={iconSize} style={{ color: iconColor }} />,
+            name: "10 subdomeinen",
           },
           {
-            icon: <Unicons.UilDatabase width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "1 database"
+            icon: <Database size={iconSize} style={{ color: iconColor }} />,
+            name: "1 database",
           },
           {
-            icon: <Unicons.UilCube width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Alle CMS installatie met 1 klik"
+            icon: (
+              <SquareMousePointer
+                size={iconSize}
+                style={{ color: iconColor }}
+              />
+            ),
+            name: "Alle CMS installatie met 1 klik",
           },
           {
-            icon: <Unicons.UilLockAccess width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "DDoS protectie"
+            icon: <GlobeLock size={iconSize} style={{ color: iconColor }} />,
+            name: "DDoS protectie",
           },
         ],
       },
@@ -108,54 +134,64 @@ const Hosting: NextPage = ({reviews}:any) => {
         price: "9,99",
         primarySpecifications: [
           {
-            icon: <Unicons.UilCloudCheck width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "5GB SSD Opslag"
+            icon: <CloudCheck size={iconSize} style={{ color: iconColor }} />,
+            name: "5GB SSD Opslag",
           },
           {
-            icon: <Unicons.UilGlobe width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Plaats voor 3 domein"
+            icon: <Globe size={iconSize} style={{ color: iconColor }} />,
+            name: "Plaats voor 3 domein",
           },
           {
-            icon: <Unicons.UilEnvelope width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Inclusief zakelijke e-mail"
+            icon: <Mail size={iconSize} style={{ color: iconColor }} />,
+            name: "Inclusief zakelijke e-mail",
           },
           {
-            icon: <Unicons.UilCommentAltQuestion width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Actieve support"
+            icon: (
+              <MessageCircleQuestionMark
+                size={iconSize}
+                style={{ color: iconColor }}
+              />
+            ),
+            name: "Actieve support",
           },
           {
-            icon: <Unicons.UilTruck width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Gratis verhuisservice"
+            icon: <Truck size={iconSize} style={{ color: iconColor }} />,
+            name: "Gratis verhuisservice",
           },
           {
-            icon: <Unicons.UilLock width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Inclusief SSL"
+            icon: <Lock size={iconSize} style={{ color: iconColor }} />,
+            name: "Inclusief SSL",
           },
         ],
         secondarySpecifications: [
           {
-            icon: <Unicons.UilEnvelopes width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "20 e-mailadressen"
+            icon: <Mails size={iconSize} style={{ color: iconColor }} />,
+            name: "20 e-mailadressen",
           },
           {
-            icon: <Unicons.UilExchangeAlt width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "250GB dataverkeer"
+            icon: <ArrowDownUp size={iconSize} style={{ color: iconColor }} />,
+            name: "250GB dataverkeer",
           },
           {
-            icon: <Unicons.UilFolderPlus width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "50 subdomeinen"
+            icon: <FolderPlus size={iconSize} style={{ color: iconColor }} />,
+            name: "50 subdomeinen",
           },
           {
-            icon: <Unicons.UilDatabase width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "3 database"
+            icon: <Database size={iconSize} style={{ color: iconColor }} />,
+            name: "3 database",
           },
           {
-            icon: <Unicons.UilCube width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Alle CMS installatie met 1 klik"
+            icon: (
+              <SquareMousePointer
+                size={iconSize}
+                style={{ color: iconColor }}
+              />
+            ),
+            name: "Alle CMS installatie met 1 klik",
           },
           {
-            icon: <Unicons.UilLockAccess width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "DDoS protectie"
+            icon: <GlobeLock size={iconSize} style={{ color: iconColor }} />,
+            name: "DDoS protectie",
           },
         ],
       },
@@ -165,167 +201,196 @@ const Hosting: NextPage = ({reviews}:any) => {
         price: "14,99",
         primarySpecifications: [
           {
-            icon: <Unicons.UilCloudCheck width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "10GB SSD Opslag"
+            icon: <CloudCheck size={iconSize} style={{ color: iconColor }} />,
+            name: "10GB SSD Opslag",
           },
           {
-            icon: <Unicons.UilGlobe width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Plaats voor 5 domein"
+            icon: <Globe size={iconSize} style={{ color: iconColor }} />,
+            name: "Plaats voor 5 domein",
           },
           {
-            icon: <Unicons.UilEnvelope width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Inclusief zakelijke e-mail"
+            icon: <Mail size={iconSize} style={{ color: iconColor }} />,
+            name: "Inclusief zakelijke e-mail",
           },
           {
-            icon: <Unicons.UilCommentAltQuestion width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Actieve support"
+            icon: (
+              <MessageCircleQuestionMark
+                size={iconSize}
+                style={{ color: iconColor }}
+              />
+            ),
+            name: "Actieve support",
           },
           {
-            icon: <Unicons.UilTruck width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Gratis verhuisservice"
+            icon: <Truck size={iconSize} style={{ color: iconColor }} />,
+            name: "Gratis verhuisservice",
           },
           {
-            icon: <Unicons.UilLock width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Inclusief SSL"
+            icon: <Lock size={iconSize} style={{ color: iconColor }} />,
+            name: "Inclusief SSL",
           },
         ],
         secondarySpecifications: [
           {
-            icon: <Unicons.UilEnvelopes width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "40 e-mailadressen"
+            icon: <Mails size={iconSize} style={{ color: iconColor }} />,
+            name: "40 e-mailadressen",
           },
           {
-            icon: <Unicons.UilExchangeAlt width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Onbeperkt dataverkeer"
+            icon: <ArrowDownUp size={iconSize} style={{ color: iconColor }} />,
+            name: "Onbeperkt dataverkeer",
           },
           {
-            icon: <Unicons.UilFolderPlus width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "100 subdomeinen"
+            icon: <FolderPlus size={iconSize} style={{ color: iconColor }} />,
+            name: "100 subdomeinen",
           },
           {
-            icon: <Unicons.UilDatabase width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "4 database"
+            icon: <Database size={iconSize} style={{ color: iconColor }} />,
+            name: "4 database",
           },
           {
-            icon: <Unicons.UilCube width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "Alle CMS installatie met 1 klik"
+            icon: (
+              <SquareMousePointer
+                size={iconSize}
+                style={{ color: iconColor }}
+              />
+            ),
+            name: "Alle CMS installatie met 1 klik",
           },
           {
-            icon: <Unicons.UilLockAccess width={iconSize} height={iconSize} style={{ color: {iconColor} }} />,
-            name: "DDoS protectie"
+            icon: <GlobeLock size={iconSize} style={{ color: iconColor }} />,
+            name: "DDoS protectie",
           },
         ],
       },
-    ]
-  }
+    ],
+  };
 
   const expertisesContent = {
     expertises: [
       {
         id: "opslag",
-        image: {src: "/icons/cloud-check-thin.svg", alt:"Opslag"},
+        image: { src: "/icons/cloud-check-thin.svg", alt: "Opslag" },
         title: "Opslag",
-        description: "Alle inhoud op je website moet worden opgeslagen, dit gebeurd op onze server. Het is belangrijk dat je voldoende ruimte hebt om al je inhoud (afbeeldingen, video’s en pagina’s) op te kunnen slaan. Wij gebruiken een SSD (Solid State Drive), deze is tot 5x sneller dan een gewone harde schijf. Dit zorgt voor hele snelle laadtijden.",
-        pageItems: [
-        ],
+        description:
+          "Alle inhoud op je website moet worden opgeslagen, dit gebeurd op onze server. Het is belangrijk dat je voldoende ruimte hebt om al je inhoud (afbeeldingen, video’s en pagina’s) op te kunnen slaan. Wij gebruiken een SSD (Solid State Drive), deze is tot 5x sneller dan een gewone harde schijf. Dit zorgt voor hele snelle laadtijden.",
+        pageItems: [],
       },
       {
         id: "domein",
-        image: {src: "/icons/globe-thin.svg", alt:"Domein en SSL"},
+        image: { src: "/icons/globe-thin.svg", alt: "Domein en SSL" },
         title: "Domeinen en SSL",
-        description: "Met een domeinnaam kun je gevonden worden op het internet. Dit is de eerste stap om je website online te zetten. SSL is een certificaat dat zorgt voor een beveiligde verbinding tussen jouw website en het internet en het beveiligd de gegevens.",
+        description:
+          "Met een domeinnaam kun je gevonden worden op het internet. Dit is de eerste stap om je website online te zetten. SSL is een certificaat dat zorgt voor een beveiligde verbinding tussen jouw website en het internet en het beveiligd de gegevens.",
         pageItems: [],
       },
       {
         id: "email",
-        image: {src: "/icons/envelope-thin.svg", alt:"Email"},
+        image: { src: "/icons/Mail-thin.svg", alt: "Email" },
         title: "E-mail",
-        description: "We zorgen voor een zakelijke e-mailadres dat eindigd met jouw gekozen domeinnaam. Je kan deze bekijken vanuit jouw eigen mail programma. Wij gebruiken een SSD (Solid State Drive), deze is tot 5x sneller dan een gewone harde schijf. Dit zorgt voor hele snelle laadtijden.",
+        description:
+          "We zorgen voor een zakelijke e-mailadres dat eindigd met jouw gekozen domeinnaam. Je kan deze bekijken vanuit jouw eigen mail programma. Wij gebruiken een SSD (Solid State Drive), deze is tot 5x sneller dan een gewone harde schijf. Dit zorgt voor hele snelle laadtijden.",
         pageItems: [],
       },
       {
         id: "ddos",
-        image: {src: "/icons/lock-access-thin.svg", alt:"Ddos protectie"},
+        image: { src: "/icons/lock-access-thin.svg", alt: "Ddos protectie" },
         title: "DDoS protectie",
-        description: "Met een (Distributed) Denial-of-Service-aanval (DDoS–aanval) wordt de capaciteit van de server aangevallen. Het resultaat van deze aanval is dat de websites die op de server staan slecht of helemaal niet meer bereikbaar zijn. De servers die wij gebruiken zijn hier optimaal voor beschermd.",
+        description:
+          "Met een (Distributed) Denial-of-Service-aanval (DDoS–aanval) wordt de capaciteit van de server aangevallen. Het resultaat van deze aanval is dat de websites die op de server staan slecht of helemaal niet meer bereikbaar zijn. De servers die wij gebruiken zijn hier optimaal voor beschermd.",
         pageItems: [],
       },
       {
         id: "database",
-        image: {src: "/icons/database-thin.svg", alt:"Database"},
+        image: { src: "/icons/database-thin.svg", alt: "Database" },
         title: "Database",
-        description: "In een database worden al je gegevens van je website opgeslagen. Dit zijn bijvoorbeeld de artikelen van je webshop zijn of de account gegevens van je WordPress website.",
+        description:
+          "In een database worden al je gegevens van je website opgeslagen. Dit zijn bijvoorbeeld de artikelen van je webshop zijn of de account gegevens van je WordPress website.",
         pageItems: [],
       },
       {
         id: "backup",
-        image: {src: "/icons/backup-thin.svg", alt:"Backup"},
+        image: { src: "/icons/backup-thin.svg", alt: "Backup" },
         title: "Back-up",
-        description: "Dit is een reservekopie van je website en database. In zo een kopie worden alle gegevens opgeslagen.",
+        description:
+          "Dit is een reservekopie van je website en database. In zo een kopie worden alle gegevens opgeslagen.",
         pageItems: [],
       },
       {
         id: "verhuisservice",
-        image: {src: "/icons/truck-thin.svg", alt:"Verhuisservice"},
+        image: { src: "/icons/truck-thin.svg", alt: "Verhuisservice" },
         title: "Verhuisservice",
-        description: "Als je al een website hebt en je deze bij ons wilt laten hosten, regelen wij gratis het overzetten.",
+        description:
+          "Als je al een website hebt en je deze bij ons wilt laten hosten, regelen wij gratis het overzetten.",
         pageItems: [],
       },
       {
         id: "support",
-        image: {src: "/icons/comment-question-thin.svg", alt:"Support"},
+        image: { src: "/icons/comment-question-thin.svg", alt: "Support" },
         title: "Support",
-        description: "Via onze admin controle pagina houden wij je website in de gaten of deze goed blijft draait. We staan altijd voor je klaar, voor al je vragen en helpen je hierbij graag.",
+        description:
+          "Via onze admin controle pagina houden wij je website in de gaten of deze goed blijft draait. We staan altijd voor je klaar, voor al je vragen en helpen je hierbij graag.",
         pageItems: [],
       },
-    ]
+    ],
   };
-  
+
   return (
     <div className={styles.container}>
       <Head>
         <title>Hosting | Vedr - Internetbureau in Zeeland</title>
-        <meta name="description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
-        <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
-        <meta property="og:locale" content="nl_NL"/>
-        <meta property="og:type" content="website"/>
-        <meta property="og:title" content="Hosting | Vedr - Internetbureau in Zeeland"/>
-        <meta property="og:description" content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"/>
-        <meta property="og:url" content="https://vedr.nl/website/hosting"/>
-        <meta property="og:site_name" content="Vedr"/>
+        <meta
+          name="description"
+          content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"
+        />
+        <meta
+          name="robots"
+          content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+        />
+        <meta property="og:locale" content="nl_NL" />
+        <meta property="og:type" content="website" />
+        <meta
+          property="og:title"
+          content="Hosting | Vedr - Internetbureau in Zeeland"
+        />
+        <meta
+          property="og:description"
+          content="Wil jij graag een nieuwe website met alles er op en eraan? Dan ben je op het juiste (web)adres!"
+        />
+        <meta property="og:url" content="https://vedr.nl/website/hosting" />
+        <meta property="og:site_name" content="Vedr" />
         <link rel="canonical" href="https://vedr.nl/website/hosting"></link>
         <link rel="icon" href="/icon-rond.svg" />
-        </Head>
-      <ResponsiveAppBar/>
+      </Head>
+      <ResponsiveAppBar />
 
       <main className={styles.main}>
         <Hero content={heroContent}></Hero>
         <ExtraInformation content={informationContent} />
 
         <Box
-        sx={{
-          marginTop: '0rem',
-          mb: '8rem',
-          display: 'flex',
-          flexDirection: {xs: 'column', md: 'row'},
-          pl: {xs: '20px', lg: '120px'},
-          pr: {xs: '20px', lg: '120px' }
-        }}>
-        {priceCardContent.cards.map((card:any) => (
+          sx={{
+            marginTop: "0rem",
+            mb: "8rem",
+            display: "flex",
+            flexDirection: { xs: "column", md: "row" },
+            pl: { xs: "20px", lg: "120px" },
+            pr: { xs: "20px", lg: "120px" },
+          }}
+        >
+          {priceCardContent.cards.map((card: any) => (
             <PriceCard content={card} key={card.title} />
-            ))}
+          ))}
         </Box>
 
         <Expertises content={expertisesContent} />
         <HelpCompanyFurther content={reviews} />
-
       </main>
 
       <footer>
-        <Footer/>
+        <Footer />
       </footer>
     </div>
-  )
-}
+  );
+};
 
 export default Hosting

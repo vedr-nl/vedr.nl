@@ -10,7 +10,6 @@ import { Box, Typography } from "@mui/material"
 import { client } from "../../utility/useContentful"
 import { documentToReactComponents } from '@contentful/rich-text-react-renderer'
 import { BLOCKS, INLINES } from "@contentful/rich-text-types";
-import * as Unicons from '@iconscout/react-unicons';
 
 import ResponsiveAppBar from "../../components/responsiveAppBar"
 import Hero from "../../sections/general/hero"
@@ -18,6 +17,7 @@ import IconNextToText from "../../components/icon-next-to-text"
 import { HelpCompanyFurther } from "../../sections/home"
 import Footer from "../../components/footer"
 import Link from "next/link";
+import { CircleUserRound, Globe } from "lucide-react";
 
 export async function getStaticPaths() {
     const cases = await client.getEntries({
@@ -115,13 +115,13 @@ const Werk: NextPage = ({cases, reviews}:any) => {
     }
 
     const infoContent = {
-      leftIcon: <Unicons.UilUserCircle width={'50px'} height={'50px'} />,
+      leftIcon: <CircleUserRound size={50} />,
       leftText: customerName,
-      leftUrlKind: 'null',
-      rigthIcon: <Unicons.UilGlobe width={'50px'} height={'50px'} />,
+      leftUrlKind: "null",
+      rigthIcon: <Globe size={50} />,
       rightText: websiteUrl,
-      rightUrlKind: 'https://'
-    }
+      rightUrlKind: "https://",
+    };
 
     let url = "https://vedr.nl/werk/" + slug
     let ogTitle = title + " | Vedr - Internetbureau in Zeeland"

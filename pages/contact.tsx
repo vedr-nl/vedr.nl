@@ -5,18 +5,18 @@ import styles from '../styles/Home.module.css'
 import Hero from '../sections/contact/hero'
 import Footer from '../components/footer'
 import ContactForm from '../components/contactForm'
-import React from 'react';
-import * as Unicons from '@iconscout/react-unicons';
-import IconNextToText from '../components/icon-next-to-text'
+import React from "react";
+import IconNextToText from "../components/icon-next-to-text";
+import { Phone, Mail } from "lucide-react";
 
 const infoContent = {
-  leftIcon: <Unicons.UilEnvelope width={'50px'} height={'50px'} />,
-  leftText: 'info@vedr.nl',
-  leftUrlKind: 'mailto:',
-  rigthIcon: <Unicons.UilPhone width={'50px'} height={'50px'} />,
-  rightText: '+31 6 39089284',
-  rightUrlKind: 'tel:',
-}
+  leftIcon: <Mail size={50} />,
+  leftText: "info@vedr.nl",
+  leftUrlKind: "mailto:",
+  rigthIcon: <Phone size={50} />,
+  rightText: "+31 6 39089284",
+  rightUrlKind: "tel:",
+};
 
 const Contact: NextPage = () => {
 

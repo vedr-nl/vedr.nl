@@ -294,6 +294,14 @@ th>p {
   border: none;
 }
 
+.left-arrow-reviews {
+  margin-left: -2rem;
+}
+
+.right-arrow-reviews {
+  margin-right: -2rem;
+}
+
 .left-arrow-reviews:hover, .right-arrow-reviews:hover {
   background: #fafafa;
 }
