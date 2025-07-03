@@ -3,7 +3,6 @@ import Link from "next/link";
 import ReviewComponent from "../../components/reviews";
 import colors from "../../styles/theme/colors";
 import fontColor from "../../styles/theme/fontColor";
-import ReviewCarousel from "../../components/review-carousel";
 
 const StyledRating = styled(Rating)({
   "& .MuiRating-iconFilled": {
