@@ -42,7 +42,7 @@ const Package = ({content}:any) => {
                     <CardContent sx={{mt: '2rem'}}>
                         <Typography variant="h3">Vedr webmaster</Typography>
                         <Typography sx={{ mt: -2.5, mb: 3 }} color={fontColors.grey}>Wij nemen de last van je schouders!</Typography>
-                        <Typography className="card-price">€24,99 / per maand</Typography>
+                        <Typography className="card-price">€49,99 / per maand</Typography>
                     </CardContent>
                     <CardActions sx={{justifyContent: "center"}}>
                         <Link href={'/contact'}>
