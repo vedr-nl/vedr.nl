@@ -1,0 +1,102 @@
+@font-face {
+  font-family: "Friends UltraBold";
+  src: url("/fonts/friends/Friends-UltraBold.ttf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Friends Regular";
+  src: url("/fonts/friends/Friends-Regular.ttf");
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #ffffff;
+  color: #13293e;
+}
+
+::selection {
+  color: #ff6565;
+  background: #e7e8e9;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+h1 {
+  font-family: "Friends UltraBold", sans-serif;
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  line-height: 1.1;
+  margin: 0 0 1.5rem;
+}
+
+h1 s {
+  text-decoration-thickness: 0.08em;
+  text-decoration-color: #ff6565;
+}
+
+.accent {
+  color: #ff6565;
+}
+
+p {
+  font-family: "Friends Regular", sans-serif;
+  font-size: clamp(1.125rem, 2.2vw, 1.5rem);
+  line-height: 1.6;
+  max-width: 48rem;
+  margin: 0;
+  color: #4a5b6c;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+}
+
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.25rem;
+  border: 2px solid #13293e;
+  border-radius: 999px;
+  font-family: "Friends Regular", sans-serif;
+  font-size: 1rem;
+  color: #13293e;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.socials a:hover,
+.socials a:focus-visible {
+  background: #ff6565;
+  border-color: #ff6565;
+  color: #ffffff;
+}
+
+.socials svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
